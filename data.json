@@ -1,0 +1,78 @@
+{
+"generated": "2026-12-01T11:46:23+00:00",
+"clients": [],
+"zones": [
+{
+"Ville": "",
+"Code": "47",
+"Enjeu": "À explorer",
+"Type de zone": "Département",
+"Notes": "Ajouté par Calliste le 01/12/2026. Niveau d'enjeu à fixer.",
+"Zone": "Lot-et-Garonne",
+"url": "https://app.notion.com/p/429b1ed9333b8104a5e1e85667606ddf"
+},
+{
+"Ville": "",
+"Code": "65",
+"Enjeu": "À explorer",
+"Type de zone": "Département",
+"Notes": "Ajouté par Calliste le 01/12/2026. Niveau d'enjeu à fixer.",
+"Zone": "Hautes-Pyrénées",
+"url": "https://app.notion.com/p/429b1ed9333b81598618e26e8bd7c575"
+},
+{
+"Ville": "",
+"Code": "64",
+"Enjeu": "Cœur de zone",
+"Type de zone": "Département",
+"Notes": "Objet social 33-40-64.",
+"Zone": "Pyrénées-Atlantiques",
+"url": "https://app.notion.com/p/429b1ed9333b81bc94f7cc9bd4ba25db"
+},
+{
+"Ville": "",
+"Code": "40",
+"Enjeu": "Cœur de zone",
+"Type de zone": "Département",
+"Notes": "Objet social 33-40-64.",
+"Zone": "Landes",
+"url": "https://app.notion.com/p/429b1ed9333b81c3bc13e0116e98ee8f"
+},
+{
+"Ville": "Toulouse",
+"Code": "31",
+"Enjeu": "À explorer",
+"Type de zone": "Département",
+"Notes": "Côté Félix (basé à Toulouse). Évoqué, non tranché.",
+"Zone": "Haute-Garonne",
+"url": "https://app.notion.com/p/429b1ed9333b81d6a8c4fae45c6b5e19"
+},
+{
+"Ville": "",
+"Code": "32",
+"Enjeu": "À explorer",
+"Type de zone": "Département",
+"Notes": "Ajouté par Calliste le 01/12/2026. Niveau d'enjeu à fixer.",
+"Zone": "Gers",
+"url": "https://app.notion.com/p/429b1ed9333b81f08c23e602c6a5f09f"
+},
+{
+"Ville": "Bordeaux",
+"Code": "33",
+"Enjeu": "Cœur de zone",
+"Type de zone": "Département",
+"Notes": "Objet social 33-40-64. Associés implantés à Bordeaux / Talence.",
+"Zone": "Gironde",
+"url": "https://app.notion.com/p/429b1ed9333b81fda7a1d9dfd42a020c"
+},
+{
+"Ville": "",
+"Code": "17",
+"Enjeu": "À explorer",
+"Type de zone": "Département",
+"Notes": "Évoqué à l’oral, zone non tranchée entre associés.",
+"Zone": "Charente-Maritime",
+"url": "https://app.notion.com/p/429b1ed9333b81ffa22dd3baad124742"
+}
+]
+}

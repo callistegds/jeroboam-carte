@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zones d'enjeux Jéroboam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: outil de travail de trois associés, net et sobre, comme une carte de cave bien tenue.
+   IDEA: la carte des secteurs épinglée au mur de l'agence, nourrie par le fichier clients.
+   PICTURE: la France des départements, teintée de rosé à bordeaux selon le poids des prospects et clients, contours pour l'enjeu décidé.
+   COLOUR and TYPE: bordeaux pour ce qui est réel (Notion), encre bleu nuit et ambre pour ce qu'on vise ; Spectral titres, Source Sans 3 outil.
+   LAYOUT: bandeau bordeaux, carte + panneau latéral, puis le tableau des zones visées. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#151214);--ink:light-dark(#201a1c,#efe9ea);--mute:light-dark(#6b6265,#a99fa2);
+--line:light-dark(#e4dfe0,#332d30);--land:light-dark(#e9e7e5,#2a2628);
+--sea:light-dark(#f4f6f7,#101416);--band:#4a1426;--bandink:#fbeff2;--card:light-dark(#faf7f8,#1d191b);
+--s1:light-dark(#f3d9df,#4a2430);--s2:light-dark(#e3a3b3,#6e2b40);--s3:light-dark(#c9647e,#9a3a57);--s4:light-dark(#9a2c4b,#c45a78);--s5:light-dark(#5c0f27,#ee98ad);
+--e1:light-dark(#1b2a4a,#9db8ea);--e2:#3f72b8;--e3:#d88b2c;--e4:#6f97a0;
+--t1:light-dark(#0b7f86,#3cc4cc);--p1:#7b1e3a;--p2:#d88b2c;--p3:#4f7f8a;--p4:#8b8486;--focus:#c0475f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Spectral,Georgia,serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+header.band{background:var(--band);color:var(--bandink);display:flex;flex-wrap:wrap;gap:16px 40px;align-items:flex-end;justify-content:space-between}
+header h1{font-size:clamp(30px,4vw,46px)}
+header p{margin:8px 0 0;max-width:62ch;opacity:.85}
+.kpis{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-end}
+.kpi b{display:block;font:700 34px/1 Spectral,serif}.kpi span{font-size:14px;opacity:.8}
+.status{font-size:14px;padding:4px 10px;border-radius:99px;background:#ffffff22;white-space:nowrap;display:inline-block;margin:2px 0}
+.wrap{max-width:1320px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:24px;align-items:start}
+.fig{position:relative;height:min(74vh,660px);min-height:380px;background:var(--sea);border:1px solid var(--line);border-radius:6px;overflow:hidden;touch-action:none}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;cursor:grab;user-select:none}
+.fig.drag>svg{cursor:grabbing}.fig.placing>svg{cursor:crosshair}
+.dep{fill:var(--land);stroke:var(--sea);stroke-width:1;vector-effect:non-scaling-stroke;transition:fill .2s}
+.dep:hover{stroke:var(--ink);stroke-width:1.5}
+.ring{fill:none;vector-effect:non-scaling-stroke;stroke-width:2.6;pointer-events:none;stroke-linejoin:round}
+.selr{fill:none;stroke:var(--ink);stroke-width:2.6;vector-effect:non-scaling-stroke;pointer-events:none;stroke-dasharray:6 4}
+.pole{fill:light-dark(#ffffffcc,#151214cc);stroke:var(--ink);stroke-width:1.6;vector-effect:non-scaling-stroke;cursor:help}
+.tour{fill:var(--t1);stroke:var(--bg);stroke-width:1.4;vector-effect:non-scaling-stroke;cursor:help}
+.tourTxt{fill:var(--t1);font-weight:700;font-style:italic;paint-order:stroke;stroke:var(--bg);stroke-linejoin:round;pointer-events:none}
+.pnum{fill:var(--ink);font-weight:700;text-anchor:middle;pointer-events:none}
+.poleTxt{fill:var(--ink);font-family:Spectral,Georgia,serif;font-weight:700;paint-order:stroke;stroke:var(--bg);stroke-linejoin:round;pointer-events:none}
+.poles{list-style:none;margin:8px 0 0;padding:0;counter-reset:p}
+.poles li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:0 8px;padding:6px 0;border-bottom:1px solid var(--line);cursor:pointer;align-items:baseline}
+.poles li .r{font-weight:700;color:var(--mute)}
+.poles li .pp{white-space:nowrap;font-variant-numeric:tabular-nums}
+.poles li .sf{grid-column:2/-1;font-size:13px;color:var(--mute)}
+.dlab{fill:var(--ink);opacity:.5;font-weight:600;pointer-events:none;text-anchor:middle}
+.pt{stroke:var(--bg);vector-effect:non-scaling-stroke;stroke-width:1.4;cursor:pointer}
+.pt.hollow{fill:var(--bg)!important;stroke-width:2}
+.pt.approx{stroke-dasharray:2 2}
+.tg rect{stroke:var(--bg);vector-effect:non-scaling-stroke;stroke-width:1.4}
+.tg text,.plab{fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-linejoin:round;font-weight:600;pointer-events:none}
+.tools{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:6px;flex-wrap:wrap;pointer-events:none}
+.tools>*{pointer-events:auto}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--bg)}
+.seg button{border:0;border-radius:0}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:14px;max-width:280px;box-shadow:0 4px 18px #0002;display:none;z-index:2}
+.tip b{display:block}
+.placebar{position:absolute;left:10px;right:10px;bottom:10px;background:var(--p1);color:#fff;border-radius:6px;padding:10px 12px;display:none;align-items:center;gap:12px;flex-wrap:wrap;z-index:3}
+.fig.placing .placebar{display:flex}
+.scale{position:absolute;left:10px;bottom:10px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:13px;display:flex;gap:6px;align-items:center;flex-wrap:wrap;max-width:calc(100% - 20px)}
+.fig.placing .scale{display:none}
+.scale i{display:inline-block;width:22px;height:12px;border-radius:2px}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+button{min-height:40px;padding:6px 12px;border-radius:6px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+button:hover{border-color:var(--mute)}
+button.pri{background:var(--p1);border-color:var(--p1);color:#fff}
+button.ghost{background:transparent;border-color:transparent;color:var(--mute)}
+button.sm{min-height:34px;padding:2px 10px;font-size:14px}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+aside h2{font-size:21px;margin-bottom:8px}
+.panel{border-top:1px solid var(--line);padding:14px 0}
+.panel:first-child{border-top:0;padding-top:0}
+.chip{display:flex;align-items:center;gap:10px;width:100%;text-align:left;margin:3px 0;font-weight:400;min-height:42px}
+.chip i{width:16px;height:16px;border-radius:50%;flex:none}
+.chip i.sq{border-radius:3px;background:transparent!important;border:3px solid}
+.chip .n{margin-left:auto;color:var(--mute);font-size:14px;white-space:nowrap}
+.chip[aria-pressed=false]{opacity:.45}
+.small{font-size:14px;color:var(--mute)}
+.ok{color:light-dark(#2f6b3a,#8fd19e)}.warn{color:light-dark(#9a5b00,#f0b45a)}
+label.f{display:block;font-size:14px;color:var(--mute);margin:10px 0 4px}
+select.f,input.f{width:100%;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+.rank{list-style:none;margin:6px 0 0;padding:0}
+.rank li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:6px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.rank li:hover b{text-decoration:underline}
+.rank .bar{grid-column:1/-1;height:6px;border-radius:3px;background:var(--s3)}
+.rank .v{font-weight:700;white-space:nowrap}
+.unp{list-style:none;margin:6px 0 0;padding:0}
+.unp li{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:4px 0}
+.selbox{background:var(--card);border-radius:6px;padding:12px}
+.tbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:28px 0 6px}
+.tbar h2{font-size:28px}
+.tbar .acts{display:flex;gap:8px;flex-wrap:wrap}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{font-size:14px;color:var(--mute);text-align:left;font-weight:600;padding:8px 6px;border-bottom:1px solid var(--line)}
+td{padding:6px;border-bottom:1px solid var(--line);vertical-align:middle}
+td select,td input{width:100%;min-height:40px;padding:4px 8px;border:1px solid transparent;border-radius:6px;background:transparent}
+td select:hover,td input:hover{border-color:var(--line)}
+td select:focus,td input:focus{border-color:var(--mute);background:var(--bg)}
+td.num{text-align:right;white-space:nowrap;font-weight:600}
+.vstate{font-size:13px;color:var(--mute);white-space:nowrap}
+.vstate button{min-height:32px;padding:2px 8px;font-size:13px}
+.rowacts{white-space:nowrap;text-align:right}
+.rowacts button{min-height:36px;padding:2px 8px;font-size:14px}
+tr.hl td{background:var(--card)}
+.empty{padding:28px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:6px}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+.csvbox{width:100%;min-height:140px;margin-top:8px;font:13px/1.4 ui-monospace,monospace;display:none}
+@media(max-width:980px){.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute);padding-top:10px}.stack td:empty{display:none}.fig{height:64vh}.kpi b{font-size:26px}.scale{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.dep{transition:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+  <div>
+    <h1>Zones d'enjeux de distribution</h1>
+    <p>La couleur des départements vient de la base Notion « Clients pro » : plus il y a de prospects et de clients, plus elle est foncée. Les contours montrent les zones visées, saisies dans la base Notion « Zones visées ».</p>
+  </div>
+  <div class="kpis" aria-live="polite">
+    <div class="kpi"><b id="kF">–</b><span>fiches Notion</span></div>
+    <div class="kpi"><b id="kC">–</b><span>clients</span></div>
+    <div class="kpi"><b id="kD">–</b><span>départements actifs</span></div>
+    <div><span class="status" id="nStat">Notion : connexion…</span><br><span class="status" id="sync">Tableau : connexion…</span></div>
+  </div>
+</header>
+
+<main class="band wrap">
+  <div class="top">
+    <div class="fig" id="fig">
+      <svg id="map" viewBox="-360 -5120 1020 950" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Carte de France des départements, teintée selon les prospects et clients">
+        <g id="gDep"></g><g id="gRing"></g><g id="gLab"></g><g id="gTg"></g><g id="gPole"></g><g id="gTour"></g><g id="gPt"></g>
+      </svg>
+      <div class="tools">
+        <div class="seg" role="group" aria-label="Couleur des départements">
+          <button type="button" id="mScore" aria-pressed="true">Prospects et clients</button><button type="button" id="mEnjeu" aria-pressed="false">Enjeu visé</button>
+        </div>
+        <button id="tPole" type="button" aria-pressed="true">Pôles</button>
+        <button id="tTour" type="button" aria-pressed="true" style="color:var(--t1)">Tourisme été</button>
+        <button id="vSW" type="button">Sud-Ouest</button>
+        <button id="vFR" type="button">France</button>
+        <button id="vFit" type="button">Tout voir</button>
+        <button id="zIn" type="button" aria-label="Zoomer">+</button>
+        <button id="zOut" type="button" aria-label="Dézoomer">−</button>
+      </div>
+      <div class="scale" id="scale"></div>
+      <div class="tip" id="tip"></div>
+      <div class="placebar"><span id="placeTxt">Cliquez sur la carte.</span><button type="button" id="placeCancel">Annuler</button></div>
+    </div>
+
+    <aside>
+      <div class="panel">
+        <h2>Fiches Notion</h2>
+        <div id="stChips"></div>
+        <p class="small" id="nInfo"></p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="small" href="https://app.notion.com/p/429b1ed9333b812a87b1cb84b4502a71" target="_blank" rel="noopener" style="align-self:center">Ouvrir la base dans Notion</a>
+        </div>
+      </div>
+      <div class="panel" id="unpPanel" hidden>
+        <h2 style="font-size:18px">À placer sur la carte</h2>
+        <p class="small">Ville introuvable ou code postal manquant : ces fiches sont au centre de leur département, ou pas du tout sur la carte. Corrigez Ville et Code postal dans Notion.</p>
+        <ul class="unp" id="unp"></ul>
+      </div>
+      <div class="panel">
+        <h2 style="font-size:18px">Pôles commerciaux</h2>
+        <p class="small">Les 6 communes les plus peuplées de chaque département visé (cercles numérotés sur la carte). Le choix du département vaut aussi pour les spots touristiques. Une région visée compte tous ses départements.</p>
+        <label class="f" for="fReg" style="margin-top:4px">Département</label>
+        <select class="f" id="fReg"></select>
+        <ol class="poles" id="poles"></ol>
+      </div>
+      <div class="panel">
+        <h2 style="font-size:18px;color:var(--t1)">Spots touristiques d'été</h2>
+        <p class="small">Par département visé, les 6 communes avec le plus de lits touristiques (hôtels, campings, résidences). En Gironde : toutes les communes côtières. Triangles sur la carte.</p>
+        <ol class="poles" id="tours"></ol>
+      </div>
+      <div class="panel">
+        <h2 style="font-size:18px">Départements les plus importants</h2>
+        <p class="small">Score : client 3, en discussion 2, contacté ou à contacter 1, perdu 0.</p>
+        <ul class="rank" id="rank"></ul>
+      </div>
+      <div class="panel">
+        <label class="f" for="fAss">Responsable / associé</label>
+        <select class="f" id="fAss"></select>
+        <label class="f" for="fType">Type d'établissement</label>
+        <select class="f" id="fType"></select>
+        <label class="f" for="fQ">Rechercher</label>
+        <input class="f" id="fQ" type="search" placeholder="Nom, ville, note…">
+      </div>
+      <div class="panel" id="selPanel" hidden>
+        <div class="selbox">
+          <h2 id="selName" style="font-size:20px"></h2>
+          <p class="small" id="selInfo"></p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            
+            <button type="button" class="sm" id="selClear">Tout afficher</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="tbar">
+    <h2>Zones visées</h2>
+    <div class="acts">
+      <a class="small" href="https://app.notion.com/p/429b1ed9333b81eb81f4f2d901f7ad63" target="_blank" rel="noopener" style="align-self:center">Modifier les zones dans Notion</a>
+      <button type="button" id="copyCsv">Copier en CSV</button>
+    </div>
+  </div>
+  <div class="small" style="margin-bottom:10px">Recopié depuis la base Notion « Zones visées », avec la colonne « Fiches Notion » qui montre ce que vous avez réellement dans la zone. <span id="legendE"></span></div>
+  <div id="tableWrap"></div>
+  <textarea class="csvbox" id="csvBox" readonly aria-label="Export CSV"></textarea>
+
+  <p class="note">Les fiches viennent des bases Notion « Clients pro » et « Zones visées » (QG Jéroboam), recopiées sur cette carte une fois par jour : une modification dans Notion apparaît ici le lendemain matin. Une fiche se place grâce à ses champs Ville et Code postal. Fond de carte : contours des départements (france-geojson d'après IGN Admin Express, Licence ouverte), simplifiés. Tourisme : INSEE, capacité des communes en hébergement touristique au 1er janvier 2025 (lits = chambres d'hôtel × 2 + emplacements de camping × 3 + lits des autres hébergements collectifs ; seules les communes où ces lits valent au moins 20 % de la population sont classées). Communes : geo.api.gouv.fr, relevé le 1er décembre 2026 (Sud-Ouest à partir de 2 000 habitants plus les villages viticoles, reste de la France à partir de 20 000).</p>
+</main>
+
+<script src="geo.js"></script>
+<script src="communes.js"></script>
+<script src="poles.js"></script>
+<script src="tourisme.js"></script>
+<script>
+{
+const K=0.688;
+const NOTION_VIEW='view://429b1ed9-333b-81ff-9c1b-000c1be38e80';
+const LV=[{k:'coeur',l:'Cœur de zone',c:'var(--e1)'},{k:'prio',l:'Prioritaire',c:'var(--e2)'},{k:'dev',l:'À développer',c:'var(--e3)'},{k:'explo',l:'À explorer',c:'var(--e4)'}];
+const LVI=Object.fromEntries(LV.map((v,i)=>[v.k,i]));
+const ST=[{k:'Client',w:3,c:'var(--p1)'},{k:'En discussion',w:2,c:'var(--p2)'},{k:'Contacté',w:1,c:'var(--p3)'},{k:'À contacter',w:1,c:'var(--p4)',hollow:1},{k:'Perdu',w:0,c:'var(--p4)'},{k:'Sans statut',w:1,c:'var(--p4)',hollow:1}];
+const STI=Object.fromEntries(ST.map((s,i)=>[s.k,i]));
+const SCALE=[[1,2,'var(--s1)'],[3,5,'var(--s2)'],[6,10,'var(--s3)'],[11,20,'var(--s4)'],[21,1e9,'var(--s5)']];
+const ASS=['Calliste','Célestin','Félix','Les trois'];
+const DN={'01':'Ain','02':'Aisne','03':'Allier','04':'Alpes-de-Haute-Provence','05':'Hautes-Alpes','06':'Alpes-Maritimes','07':'Ardèche','08':'Ardennes','09':'Ariège','10':'Aube','11':'Aude','12':'Aveyron','13':'Bouches-du-Rhône','14':'Calvados','15':'Cantal','16':'Charente','17':'Charente-Maritime','18':'Cher','19':'Corrèze','21':"Côte-d'Or",'22':"Côtes-d'Armor",'23':'Creuse','24':'Dordogne','25':'Doubs','26':'Drôme','27':'Eure','28':'Eure-et-Loir','29':'Finistère','2A':'Corse-du-Sud','2B':'Haute-Corse','30':'Gard','31':'Haute-Garonne','32':'Gers','33':'Gironde','34':'Hérault','35':'Ille-et-Vilaine','36':'Indre','37':'Indre-et-Loire','38':'Isère','39':'Jura','40':'Landes','41':'Loir-et-Cher','42':'Loire','43':'Haute-Loire','44':'Loire-Atlantique','45':'Loiret','46':'Lot','47':'Lot-et-Garonne','48':'Lozère','49':'Maine-et-Loire','50':'Manche','51':'Marne','52':'Haute-Marne','53':'Mayenne','54':'Meurthe-et-Moselle','55':'Meuse','56':'Morbihan','57':'Moselle','58':'Nièvre','59':'Nord','60':'Oise','61':'Orne','62':'Pas-de-Calais','63':'Puy-de-Dôme','64':'Pyrénées-Atlantiques','65':'Hautes-Pyrénées','66':'Pyrénées-Orientales','67':'Bas-Rhin','68':'Haut-Rhin','69':'Rhône','70':'Haute-Saône','71':'Saône-et-Loire','72':'Sarthe','73':'Savoie','74':'Haute-Savoie','75':'Paris','76':'Seine-Maritime','77':'Seine-et-Marne','78':'Yvelines','79':'Deux-Sèvres','80':'Somme','81':'Tarn','82':'Tarn-et-Garonne','83':'Var','84':'Vaucluse','85':'Vendée','86':'Vienne','87':'Haute-Vienne','88':'Vosges','89':'Yonne','90':'Territoire de Belfort','91':'Essonne','92':'Hauts-de-Seine','93':'Seine-Saint-Denis','94':'Val-de-Marne','95':"Val-d'Oise"};
+const REG={'75':['Nouvelle-Aquitaine','16 17 19 23 24 33 40 47 64 79 86 87'],'76':['Occitanie','09 11 12 30 31 32 34 46 48 65 66 81 82'],'84':['Auvergne-Rhône-Alpes','01 03 07 15 26 38 42 43 63 69 73 74'],'27':['Bourgogne-Franche-Comté','21 25 39 58 70 71 89 90'],'53':['Bretagne','22 29 35 56'],'24':['Centre-Val de Loire','18 28 36 37 41 45'],'94':['Corse','2A 2B'],'44':['Grand Est','08 10 51 52 54 55 57 67 68 88'],'32':['Hauts-de-France','02 59 60 62 80'],'11':['Île-de-France','75 77 78 91 92 93 94 95'],'28':['Normandie','14 27 50 61 76'],'52':['Pays de la Loire','44 49 53 72 85'],'93':["Provence-Alpes-Côte d'Azur",'04 05 06 13 83 84']};
+const D2R={};for(const[r,[,ds]]of Object.entries(REG))for(const d of ds.split(' '))D2R[d]=r;
+const regDeps=r=>REG[r]?.[1].split(' ')||[];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const plural=(n,s,p)=>n+' '+(n>1?(p||s+'s'):s);
+/* Pôles : 6 communes les plus peuplées par département (poles.js) */
+const POLES=window.POLES_DEP.split('\n').flatMap(l=>{const[d,list]=l.split(/:(.*)/s);return list.split(';').map((it,i)=>{const[nom,pop,lon,lat]=it.split(',');return{dep:d,reg:D2R[d],rank:i+1,nom,pop:+pop,lon:+lon,lat:+lat}})});
+const TOURS=(()=>{const out=[];for(const l of window.TOURISME.split('\n')){const[d,list]=l.split(/:(.*)/s);const coast=d==='C33',dep=coast?'33':d;
+  list.split(';').forEach((it,i)=>{const[nom,lits,lon,lat]=it.split(',');const ex=out.find(o=>o.dep===dep&&o.nom===nom);if(ex){if(coast)ex.coast=true;return}
+    out.push({dep,nom,lits:+lits,lon:+lon,lat:+lat,top:!coast,coast})})}
+  for(const d of new Set(out.map(o=>o.dep))){out.filter(o=>o.dep===d).sort((a,b)=>b.lits-a.lits).forEach((o,i)=>o.rank=i+1)}return out})();
+const fmtPop=n=>n.toLocaleString('fr-FR');
+
+/* ---------- géographie ---------- */
+const DEP={};
+for(const line of window.GEO_DEP.split('\n')){
+  const [code,body]=line.split('|');
+  const rings=body.split(';').map(r=>{let x=0,y=0;return r.split(' ').map(p=>{const[a,b]=p.split(',').map(Number);x+=a;y+=b;return[x*K,-y]})});
+  let best=rings[0],ba=0;
+  for(const r of rings){let a=0;for(let i=0;i<r.length;i++){const[p,q]=r[i],[s,t]=r[(i+1)%r.length];a+=p*t-s*q}if(Math.abs(a)>ba){ba=Math.abs(a);best=r}}
+  let cx=0,cy=0;for(const[p,q]of best){cx+=p;cy+=q}cx/=best.length;cy/=best.length;
+  const xs=rings.flat();
+  DEP[code]={rings,cx,cy,d:rings.map(r=>'M'+r.map(([p,q])=>p.toFixed(1)+' '+q).join('L')+'Z').join(''),
+    box:[Math.min(...xs.map(p=>p[0])),Math.min(...xs.map(p=>p[1])),Math.max(...xs.map(p=>p[0])),Math.max(...xs.map(p=>p[1]))]};
+}
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[’']/g,' ').replace(/\bst\b/g,'saint').replace(/\bste\b/g,'sainte').replace(/[^a-z0-9]+/g,' ').replace(/\s+\d+\s*(e|er|eme)?$/,'').replace(/\bcedex\b.*$/,'').trim();
+const CITY=[],CBYKEY={},CBYNAME={},NIDX={};
+for(const line of window.COMMUNES.split('\n')){
+  const[dep,list]=line.split(/:(.*)/s);
+  for(const it of list.split(';')){const m=it.match(/^(.*),(-?\d+),(-?\d+)$/);if(!m)continue;
+    const c={nom:m[1],dep,lon:+m[2],lat:+m[3]};c.key=c.nom+' ('+dep+')';CITY.push(c);CBYKEY[c.key.toLowerCase()]=c;(CBYNAME[c.nom.toLowerCase()]??=[]).push(c);(NIDX[norm(c.nom)]??=[]).push(c)}
+}
+function findCity(v){v=(v||'').trim().toLowerCase();if(!v)return null;if(CBYKEY[v])return CBYKEY[v];const l=CBYNAME[v];return l&&l.length===1?l[0]:null}
+function cpDep(cp){cp=String(cp||'').replace(/\D/g,'');if(cp.length!==5)return '';if(cp.startsWith('97')||cp.startsWith('98'))return '';if(cp.startsWith('20'))return +cp<20200?'2A':'2B';const d=cp.slice(0,2);return DN[d]?d:''}
+function deptAt(x,y){for(const[code,d]of Object.entries(DEP))for(const r of d.rings){let inside=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const[xi,yi]=r[i],[xj,yj]=r[j];if((yi>y)!==(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi)inside=!inside}if(inside)return code}return ''}
+
+/* ---------- état ---------- */
+let rows=[],col=null,readOnly=false,shared=false,fiches=[],places={},placesCol=null,notionOk=false;
+const dirty={},chain={},timers={};
+const st={tours:true,poles:true,reg:'*',mode:'score',hideSt:new Set(['Perdu']),ass:'',assNone:false,type:'',q:'',sel:'',placing:null};
+function zoneLabel(z){if(!z)return '';const[t,c]=z.split(':');return t==='R'?(REG[c]?.[0]||''):(DN[c]?c+' · '+DN[c]:'')}
+function rowDep(r){return r.dep||(r.zone&&r.zone[0]==='D'?r.zone.slice(2):'')}
+function zoneDeps(r){return r.zone?.[0]==='R'?regDeps(r.zone.slice(2)):(rowDep(r)?[rowDep(r)]:[])}
+function rowVisible(r){
+  if(st.ass&&r.associe!==st.ass)return false;if(st.assNone&&r.associe)return false;
+  if(st.q){const h=[r.ville,zoneLabel(r.zone),r.note,r.associe].join(' ').toLowerCase();if(!h.includes(st.q))return false}return true}
+function ficheVisible(f){
+  if(st.hideSt.has(f.statut))return false;
+  if(st.ass&&f.resp!==st.ass&&!(st.ass==='Les trois'))return false;if(st.assNone&&f.resp)return false;
+  if(st.type&&f.type!==st.type)return false;
+  if(st.q){const h=[f.nom,f.ville,f.type,f.notes,f.resp,f.action].join(' ').toLowerCase();if(!h.includes(st.q))return false}return true}
+function touchesSel(r){if(!st.sel)return true;return zoneDeps(r).includes(st.sel)}
+
+/* ---------- Notion ---------- */
+function flat(v){if(v==null)return '';if(typeof v==='string'||typeof v==='number'||typeof v==='boolean')return String(v);
+  if(Array.isArray(v))return v.map(flat).filter(Boolean).join(', ');
+  if(typeof v==='object'){for(const k of ['name','plain_text','text','content','title','value','start','string','number','url','email','phone_number'])if(v[k]!=null&&v[k]!=='')return flat(v[k]);if(v.type&&v[v.type]!=null)return flat(v[v.type])}return ''}
+function prop(row,name){const srcs=[row.properties,row.values,row];for(const P of srcs){if(!P||typeof P!=='object')continue;
+  for(const k of Object.keys(P)){const kk=k.toLowerCase();if(kk===name.toLowerCase()||kk==='date:'+name.toLowerCase()+':start')return flat(P[k])}}return ''}
+function parseRows(payload){let p=payload;if(typeof p==='string'){try{p=JSON.parse(p)}catch{return {rows:[],more:false}}}
+  const list=Array.isArray(p)?p:(p?.results||p?.rows||p?.data||[]);return {rows:Array.isArray(list)?list:[],more:!!p?.has_more,cursor:p?.next_cursor||null}}
+function toFiche(row){
+  const url=flat(row.url)||'';const id=(String(row.id||url).replace(/-/g,'').match(/[0-9a-f]{32}/i)||[''])[0];
+  const f={id,url:/^https:\/\//.test(url)?url:(id?'https://app.notion.com/p/'+id:''),nom:prop(row,'Nom')||'(sans nom)',statut:prop(row,'Statut')||'Sans statut',type:prop(row,'Type'),
+    ville:prop(row,'Ville'),cp:prop(row,'Code postal'),resp:prop(row,'Responsable'),action:prop(row,'Prochaine action'),contact:prop(row,'Dernier contact'),notes:prop(row,'Notes')};
+  if(STI[f.statut]==null)f.statut='Sans statut';
+  locate(f);return f}
+function locate(f){
+  f.dep='';f.lon=null;f.lat=null;f.prec='';
+  const o=f.id&&places[f.id];
+  if(o&&o.lon!=null){Object.assign(f,{lon:o.lon,lat:o.lat,dep:o.dep||'',prec:'manuel'});return}
+  const dep=cpDep(f.cp),cand=NIDX[norm(f.ville)]||[];
+  let c=dep?cand.find(x=>x.dep===dep):(cand.length===1?cand[0]:null);
+  if(c){Object.assign(f,{lon:c.lon,lat:c.lat,dep:c.dep,prec:'ville'});return}
+  if(dep){Object.assign(f,{dep,lon:DEP[dep].cx/K,lat:-DEP[dep].cy,prec:'dep'})}}
+const weight=f=>ST[STI[f.statut]]?.w??1;
+
+let mcp=null,nUnsub=null,nLast=0;
+async function loadMore(first){let all=first.rows.map(toFiche),cur=first.cursor,more=first.more,guard=0;
+  while(more&&cur&&guard++<30){try{const r=await mcp.callTool('Notion','notion-query-data-sources',{data:{mode:'view',view_url:NOTION_VIEW,page_size:100,start_cursor:cur}});const p=parseRows(r.payload);all=all.concat(p.rows.map(toFiche));more=p.more;cur=p.cursor}catch(e){nStatus('warn','Notion : lecture partielle ('+(e?.code||'erreur')+')');break}}
+  return all}
+function nStatus(cls,t){const el=$('nStat');el.textContent=t}
+function startNotion(){
+  if(!mcp){nStatus('','Notion : indisponible dans cet aperçu');$('nInfo').textContent='La lecture de Notion fonctionne quand la page est ouverte dans Claude, avec le connecteur Notion branché.';return}
+  if(nUnsub)nUnsub();
+  nUnsub=mcp.watchTool('Notion','notion-query-data-sources',{data:{mode:'view',view_url:NOTION_VIEW,page_size:100}},async ev=>{
+    if(ev.type==='data'){const p=parseRows(ev.result.payload);fiches=await loadMore(p);notionOk=true;nLast=ev.result.cache?.storedAt||Date.now();
+      nStatus('','Notion : '+plural(fiches.length,'fiche')+' · '+new Date(nLast).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}));render();return}
+    const c=ev.error?.code;
+    if(['needs_reauth','server_not_connected','blocked_by_policy','approval_required','not_in_manifest','selection_required','consent_required'].includes(c)){fiches=[];notionOk=false;render()}
+    const msg={needs_reauth:'Reconnectez Notion dans claude.ai, Réglages → Connecteurs.',server_not_connected:'Ajoutez le connecteur Notion dans claude.ai, Réglages → Connecteurs.',selection_required:'Choisissez quel connecteur Notion utiliser quand claude.ai le demande.',approval_required:'La page a besoin de votre accord pour lire Notion : cliquez sur Actualiser.',not_in_manifest:'La lecture de Notion n’est pas autorisée pour cette page.',blocked_by_policy:'Votre organisation bloque cet accès à Notion.',server_unavailable:'Notion ne répond pas pour l’instant, nouvel essai automatique.'}[c]||('Lecture de Notion impossible ('+(c||'erreur')+').');
+    nStatus('','Notion : '+(notionOk?'données du '+new Date(nLast).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):'non chargé'));$('nInfo').textContent=msg;
+  },{refetchInterval:120000,cache:{staleTime:60000,gcTime:86400000}})}
+if(false)(async()=>{
+  try{const r=await mcp.callTool('Notion','notion-query-data-sources',{data:{mode:'view',view_url:NOTION_VIEW,page_size:100}},{cache:{staleTime:0,gcTime:86400000,refresh:true}});
+    const p=parseRows(r.payload);fiches=await loadMore(p);notionOk=true;nLast=Date.now();$('nInfo').textContent='';
+    nStatus('','Notion : '+plural(fiches.length,'fiche')+' · '+new Date(nLast).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}));render()}
+  catch(e){$('nInfo').textContent='Actualisation impossible ('+(e?.code||'erreur')+').'}
+})();
+
+/* ---------- carte ---------- */
+const svg=$('map'),gDep=$('gDep'),gRing=$('gRing'),gLab=$('gLab'),gTg=$('gTg'),gPole=$('gPole'),gTour=$('gTour'),gPt=$('gPt'),fig=$('fig'),tip=$('tip');
+gDep.innerHTML=Object.entries(DEP).map(([c,d])=>`<path class="dep" data-c="${c}" d="${d.d}"/>`).join('');
+const pathOf={};for(const p of gDep.children)pathOf[p.dataset.c]=p;
+let vb={x:-360,y:-5120,w:1020,h:950},visF=[];
+function setVB(){svg.setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`);drawOverlay()}
+function upp(){const r=svg.getBoundingClientRect();return Math.max(vb.w/(r.width||1),vb.h/(r.height||1))}
+function fitBox(x0,y0,x1,y1,pad=.12){const w=Math.max(x1-x0,40),h=Math.max(y1-y0,40);vb={x:x0-w*pad,y:y0-h*pad,w:w*(1+2*pad),h:h*(1+2*pad)};setVB()}
+const viewSW=()=>fitBox(-190*K,-4680,280*K,-4250,.04);
+const viewFR=()=>{vb={x:-360,y:-5120,w:1020,h:950};setVB()};
+function viewFit(){const xs=[],ys=[];
+  for(const f of fiches.filter(ficheVisible))if(f.lon!=null){xs.push(f.lon*K);ys.push(-f.lat)}
+  for(const r of rows.filter(rowVisible))for(const d of zoneDeps(r)){const b=DEP[d]?.box;if(b){xs.push(b[0],b[2]);ys.push(b[1],b[3])}}
+  if(!xs.length)return viewSW();fitBox(Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys),.08)}
+function zoomAt(f,cx,cy){const nw=Math.min(Math.max(vb.w*f,40),1600),k=nw/vb.w;vb={x:cx-(cx-vb.x)*k,y:cy-(cy-vb.y)*k,w:nw,h:vb.h*k};setVB()}
+function toMap(e){const pt=svg.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;return pt.matrixTransform(svg.getScreenCTM().inverse())}
+function scores(){const s={},n={};for(const f of fiches){if(!ficheVisible(f)||!f.dep)continue;s[f.dep]=(s[f.dep]||0)+weight(f);n[f.dep]=(n[f.dep]||[]);n[f.dep].push(f)}return {s,n}}
+function scaleColor(v){for(const[a,b,c]of SCALE)if(v>=a&&v<=b)return c;return ''}
+function enjeuByDep(){const best={},weak={};
+  for(const r of rows){if(!rowVisible(r)||!r.zone)continue;const i=LVI[r.niveau]??3;
+    if(r.zone[0]==='R')for(const d of regDeps(r.zone.slice(2)))weak[d]=Math.min(weak[d]??9,i);else{const d=rowDep(r);if(d)best[d]=Math.min(best[d]??9,i)}}
+  return {best,weak}}
+
+function drawOverlay(){
+  const u=upp(),{s}=scores(),{best,weak}=enjeuByDep();
+  for(const[c,p]of Object.entries(pathOf)){
+    if(st.mode==='score'){p.style.fill=s[c]>0?scaleColor(s[c]):'';p.style.fillOpacity=''}
+    else{const i=best[c]??weak[c];p.style.fill=i==null?'':LV[i].c;p.style.fillOpacity=best[c]!=null?'.85':(weak[c]!=null?'.4':'')}}
+  let rings='';
+  if(st.mode==='score')for(const c of Object.keys(DEP)){const i=best[c]??weak[c];if(i==null)continue;rings+=`<path class="ring" d="${DEP[c].d}" style="stroke:${LV[i].c}${best[c]==null?';stroke-dasharray:5 4':''}"/>`}
+  if(st.sel&&DEP[st.sel])rings+=`<path class="selr" d="${DEP[st.sel].d}"/>`;
+  gRing.innerHTML=rings;
+  gLab.innerHTML=vb.w<520?Object.entries(DEP).map(([c,d])=>`<text class="dlab" x="${d.cx.toFixed(1)}" y="${d.cy.toFixed(1)}" font-size="${(12*u).toFixed(2)}">${c}</text>`).join(''):'';
+  // villes cibles du tableau (carrés)
+  const tg=rows.filter(r=>r.lon!=null&&r.ville&&rowVisible(r));const sz=7*u,boxes=[];
+  gTg.innerHTML=tg.map(r=>{const x=r.lon*K,y=-r.lat,c=LV[LVI[r.niveau]??3].c;const w=(String(r.ville).length*7+4)*u;
+    const lab=!boxes.some(b=>x+9*u<b.x+b.w&&b.x<x+9*u+w&&y-7*u<b.y+b.h&&b.y<y+7*u);if(lab)boxes.push({x:x+9*u,y:y-7*u,w,h:14*u});
+    return `<g class="tg"><rect x="${(x-sz/2).toFixed(2)}" y="${(y-sz/2).toFixed(2)}" width="${sz.toFixed(2)}" height="${sz.toFixed(2)}" transform="rotate(45 ${x.toFixed(2)} ${y.toFixed(2)})" style="fill:${c}"/>${lab?`<text x="${(x+9*u).toFixed(2)}" y="${(y+4.5*u).toFixed(2)}" font-size="${(13*u).toFixed(2)}" stroke-width="${(3*u).toFixed(2)}">${esc(r.ville)}</text>`:''}</g>`}).join('');
+  // pôles commerciaux
+  const labBoxes=[];
+  if(st.poles){const tr=targetDeps(),pb=labBoxes;const sorted=POLES.filter(P=>tr.has(P.dep)).sort((a,b)=>a.rank-b.rank||b.pop-a.pop);
+    gPole.innerHTML=sorted.map(P=>{const x=P.lon*K,y=-P.lat,R=Math.min(4.5+Math.sqrt(P.pop/1000)*.5,16)*u,w=(P.nom.length*7.6+4)*u,lx=x+R+3*u,ly=y-7*u;
+      const show=!pb.some(b=>lx<b.x+b.w&&b.x<lx+w&&ly<b.y+b.h&&b.y<ly+15*u);if(show)pb.push({x:lx,y:ly,w,h:15*u});
+      return `<g><circle class="pole" data-p="${P.dep}-${P.rank}" cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${R.toFixed(2)}"${P.dep===st.reg?' style="stroke-width:2.6"':''}/><text class="pnum" x="${x.toFixed(2)}" y="${(y+4*u).toFixed(2)}" font-size="${(11*u).toFixed(2)}">${P.rank}</text>${show?`<text class="poleTxt" x="${lx.toFixed(2)}" y="${(y+5*u).toFixed(2)}" font-size="${(14*u).toFixed(2)}" stroke-width="${(3.2*u).toFixed(2)}">${esc(P.nom)}</text>`:''}</g>`}).join('')}
+  else gPole.innerHTML='';
+  // spots touristiques (triangles)
+  if(st.tours){const tr=targetDeps(),tb=labBoxes;
+    gTour.innerHTML=TOURS.filter(T=>tr.has(T.dep)).sort((a,b)=>b.lits-a.lits).map(T=>{const x=T.lon*K,y=-T.lat,r=Math.min(4+Math.sqrt(T.lits/100)*.6,10)*u;
+      const w=(T.nom.length*7+4)*u,lx=x+r+3*u,ly=y+1*u;const show=!tb.some(b=>lx<b.x+b.w&&b.x<lx+w&&ly<b.y+b.h&&b.y<ly+14*u);if(show)tb.push({x:lx,y:ly,w,h:14*u});
+      const pts=[[x,y-r],[x+r*.95,y+r*.7],[x-r*.95,y+r*.7]].map(p=>p[0].toFixed(2)+','+p[1].toFixed(2)).join(' ');
+      return `<polygon class="tour" data-t="${esc(T.dep+'|'+T.nom)}" points="${pts}"/>${show?`<text class="tourTxt" x="${lx.toFixed(2)}" y="${(y+12*u).toFixed(2)}" font-size="${(12.5*u).toFixed(2)}" stroke-width="${(3*u).toFixed(2)}">${esc(T.nom)}</text>`:''}`}).join('')}
+  else gTour.innerHTML='';
+  // fiches Notion (ronds)
+  visF=fiches.filter(f=>f.lon!=null&&ficheVisible(f)).sort((a,b)=>weight(a)-weight(b));
+  const showNames=vb.w<260;
+  gPt.innerHTML=visF.map((f,i)=>{const S=ST[STI[f.statut]];const r=(f.statut==='Client'?6:4.8)*u;
+    return `<circle class="pt${S.hollow?' hollow':''}${f.prec==='dep'?' approx':''}" data-i="${i}" cx="${(f.lon*K).toFixed(2)}" cy="${(-f.lat).toFixed(2)}" r="${r.toFixed(2)}" style="fill:${S.c};${S.hollow?'stroke:'+S.c:''}"/>`+(showNames?`<text class="plab" x="${(f.lon*K+7*u).toFixed(2)}" y="${(-f.lat-6*u).toFixed(2)}" font-size="${(11*u).toFixed(2)}" stroke-width="${(3*u).toFixed(2)}">${esc(f.nom)}</text>`:'')}).join('');
+  drawScale()}
+function drawScale(){const el=$('scale');
+  el.innerHTML=st.mode==='score'?'<span>Score</span>'+SCALE.map(([a,b,c])=>`<i style="background:${c}" title="${a}${b<1e8?'–'+b:'+'}"></i><span>${a}${b<1e8?'–'+b:'+'}</span>`).join('')+'<span style="margin-left:6px">Contour = zone visée</span>'
+    :'<span>Enjeu visé</span>'+LV.map(v=>`<i style="background:${v.c}"></i><span>${v.l}</span>`).join('')}
+new ResizeObserver(()=>drawOverlay()).observe(fig);
+
+let drag=null,moved=false;
+svg.addEventListener('pointerdown',e=>{if(e.button)return;drag={x:e.clientX,y:e.clientY,vb:{...vb},u:upp()};moved=false;svg.setPointerCapture(e.pointerId)});
+function showTip(e,html){const fr=fig.getBoundingClientRect();tip.innerHTML=html;tip.style.display='block';
+  tip.style.left=Math.max(4,Math.min(e.clientX-fr.left+14,fr.width-tip.offsetWidth-8))+'px';tip.style.top=Math.max(4,Math.min(e.clientY-fr.top+14,fr.height-tip.offsetHeight-8))+'px'}
+svg.addEventListener('pointermove',e=>{
+  if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>4){moved=true;fig.classList.add('drag')}
+    if(moved){vb={...drag.vb,x:drag.vb.x-dx*drag.u,y:drag.vb.y-dy*drag.u};setVB()}return}
+  const el=document.elementFromPoint(e.clientX,e.clientY);
+  if(el?.classList?.contains('tour')){const[d,nm]=el.dataset.t.split('|'),T=TOURS.find(x=>x.dep===d&&x.nom===nm);if(T){const nf=fichesIn(T);
+    return showTip(e,`<b>${esc(T.nom)} (${esc(T.dep)})</b>${fmtPop(T.lits)} lits touristiques marchands${T.coast?'<br>Commune côtière':''}${T.top?'<br>'+(T.rank)+'e du département en lits':''}<br>${notionOk?plural(nf.length,'fiche')+' Notion':''}`)}}
+  if(el?.classList?.contains('pole')){const[r,k]=el.dataset.p.split('-'),P=POLES.find(x=>x.dep===r&&x.rank===+k);const nf=fichesIn(P);
+    return showTip(e,`<b>${esc(P.nom)} (${esc(P.dep)})</b>${esc(P.rank===1?'1re':P.rank+'e')} ville du département ${esc(P.dep+' · '+DN[P.dep])}<br>${fmtPop(P.pop)} habitants<br>${notionOk?plural(nf.length,'fiche')+' Notion':''}`)}
+  if(el?.classList?.contains('pt')){const f=visF[+el.dataset.i];if(!f)return;
+    return showTip(e,`<b>${esc(f.nom)}</b><span class="dot"></span>${esc([f.type,f.statut].filter(Boolean).join(' · '))}<br>${esc([f.ville,f.cp].filter(Boolean).join(' '))}${f.resp?'<br>Responsable : '+esc(f.resp):''}${f.action?'<br>Prochaine action : '+esc(f.action):''}${f.prec==='dep'?'<br><span class="small">Placée au centre du département</span>':''}`)}
+  const c=e.target.dataset?.c;if(!c){tip.style.display='none';return}
+  const {s,n}=scores(),list=n[c]||[],zr=rows.filter(r=>rowVisible(r)&&zoneDeps(r).includes(c));
+  const byS=ST.map(S=>[S.k,list.filter(f=>f.statut===S.k).length]).filter(x=>x[1]);
+  showTip(e,`<b>${esc(c+' · '+DN[c])}</b><span class="small">${esc(REG[D2R[c]]?.[0]||'')}</span><br>Score ${s[c]||0}${byS.length?' — '+byS.map(([k,v])=>esc(v+' '+k.toLowerCase())).join(', '):' — aucune fiche'}${zr.length?'<br>Visé : '+zr.map(r=>esc(LV[LVI[r.niveau]??3].l+(r.ville?' ('+r.ville+')':''))).join(', '):''}`)});
+svg.addEventListener('pointerleave',()=>tip.style.display='none');
+svg.addEventListener('pointerup',e=>{fig.classList.remove('drag');const wasDrag=moved;drag=null;if(wasDrag)return;
+  const p=toMap(e);
+  if(st.placing){const dep=deptAt(p.x,p.y),pos={lon:Math.round(p.x/K),lat:Math.round(-p.y),dep};
+    if(st.placing.kind==='row'){const r=rows.find(x=>x.id===st.placing.id);if(r){const ch={...pos,place:'manuel'};if(!r.zone&&dep)ch.zone='D:'+dep;edit(r.id,ch,true)}}
+    else savePlace(st.placing.id,pos);
+    stopPlacing();return}
+  const el=document.elementFromPoint(e.clientX,e.clientY);
+  if(el?.classList?.contains('pole')){st.reg=el.dataset.p.split('-')[0];render();return}
+  if(el?.classList?.contains('pt')){const f=visF[+el.dataset.i];if(f?.url)window.open(f.url,'_blank','noopener');return}
+  const c=e.target.dataset?.c;select(c&&c!==st.sel?c:'')});
+svg.addEventListener('wheel',e=>{e.preventDefault();const p=toMap(e);zoomAt(Math.pow(1.0015,e.deltaY),p.x,p.y)},{passive:false});
+$('zIn').onclick=()=>zoomAt(.7,vb.x+vb.w/2,vb.y+vb.h/2);
+$('zOut').onclick=()=>zoomAt(1/.7,vb.x+vb.w/2,vb.y+vb.h/2);
+$('vSW').onclick=viewSW;$('vFR').onclick=viewFR;$('vFit').onclick=viewFit;
+$('tTour').onclick=()=>{st.tours=!st.tours;$('tTour').setAttribute('aria-pressed',st.tours);drawOverlay()};
+$('tours').addEventListener('click',e=>{const li=e.target.closest('li');if(!li)return;const[d,nm]=li.dataset.t.split('|'),T=TOURS.find(x=>x.dep===d&&x.nom===nm);if(T)fitBox(T.lon*K-40,-T.lat-30,T.lon*K+40,-T.lat+30,0)});
+$('tPole').onclick=()=>{st.poles=!st.poles;$('tPole').setAttribute('aria-pressed',st.poles);drawOverlay()};
+
+$('fReg').onchange=e=>{st.reg=e.target.value;render();const bx=(st.reg==='*'?[...targetDeps()]:[st.reg]).map(d=>DEP[d].box);fitBox(Math.min(...bx.map(b=>b[0])),Math.min(...bx.map(b=>b[1])),Math.max(...bx.map(b=>b[2])),Math.max(...bx.map(b=>b[3])),.12)};
+$('poles').addEventListener('click',e=>{const li=e.target.closest('li');if(!li)return;const[d,k]=li.dataset.k.split('-');const P=POLES.find(x=>x.dep===d&&x.rank===+k);if(P)fitBox(P.lon*K-45,-P.lat-34,P.lon*K+45,-P.lat+34,0)});
+function targetDeps(){const set=new Set();for(const r of rows){if(!r.zone)continue;for(const d of zoneDeps(r))if(DN[d])set.add(d)}return set}
+function syncRegSelect(){const tr=[...targetDeps()].sort();const sel=$('fReg');
+  const html=(tr.length>1?'<option value="*">Tous nos départements</option>':'')+tr.map(c=>`<option value="${c}">${c} · ${esc(DN[c])}</option>`).join('');if(sel.dataset.h!==html){sel.innerHTML=html;sel.dataset.h=html}
+  if(st.reg!=='*'&&!tr.includes(st.reg))st.reg=tr.length>1?'*':(tr[0]||'');sel.value=st.reg;sel.disabled=!tr.length;return tr}
+function fichesIn(P){const n=norm(P.nom);return fiches.filter(f=>f.dep===P.dep&&norm(f.ville)===n)}
+function setMode(m){st.mode=m;$('mScore').setAttribute('aria-pressed',m==='score');$('mEnjeu').setAttribute('aria-pressed',m==='enjeu');drawOverlay()}
+$('mScore').onclick=()=>setMode('score');$('mEnjeu').onclick=()=>setMode('enjeu');
+
+function startPlacing(kind,id,label){st.placing={kind,id};fig.classList.add('placing');
+  $('placeTxt').textContent=`Cliquez sur la carte pour placer « ${label||'cette fiche'} ».`;fig.scrollIntoView({behavior:'smooth',block:'center'})}
+function stopPlacing(){st.placing=null;fig.classList.remove('placing')}
+$('placeCancel').onclick=stopPlacing;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&st.placing)stopPlacing()});
+function savePlace(id,pos){if(!id)return;places[id]={...pos,maj:new Date().toISOString()};fiches.forEach(f=>{if(f.id===id)locate(f)});render();
+  if(placesCol)placesCol.doc(id).set(places[id]).catch(err)}
+
+/* ---------- panneau ---------- */
+$('fAss').innerHTML='<option value="">Tous</option>'+ASS.map(a=>`<option>${a}</option>`).join('')+'<option value="—">Non attribué</option>';
+$('fAss').onchange=e=>{const v=e.target.value;st.ass=v==='—'?'':v;st.assNone=v==='—';render()};
+$('fType').innerHTML='<option value="">Tous</option>'+['Caviste','Restaurant','Bar à vins','Hôtel','Épicerie fine','Autre'].map(a=>`<option>${a}</option>`).join('');
+$('fType').onchange=e=>{st.type=e.target.value;render()};
+$('fQ').oninput=e=>{st.q=e.target.value.trim().toLowerCase();render()};
+function select(c){st.sel=c||'';render()}
+$('selClear').onclick=()=>select('');
+
+$('stChips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const k=b.dataset.k;st.hideSt.has(k)?st.hideSt.delete(k):st.hideSt.add(k);render()});
+$('rank').addEventListener('click',e=>{const li=e.target.closest('li');if(!li)return;const d=li.dataset.d;select(d);const b=DEP[d].box;fitBox(b[0],b[1],b[2],b[3],.5)});
+$('unp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=fiches.find(x=>x.id===b.dataset.id);if(f)startPlacing('notion',f.id,f.nom)});
+
+function renderSide(){
+  const cnt={};for(const f of fiches)cnt[f.statut]=(cnt[f.statut]||0)+1;
+  $('stChips').innerHTML=ST.filter(S=>S.k!=='Sans statut'||cnt[S.k]).map(S=>`<button type="button" class="chip" data-k="${esc(S.k)}" aria-pressed="${!st.hideSt.has(S.k)}"><i style="background:${S.hollow?'transparent':S.c};${S.hollow?'border:2px solid '+S.c:''}"></i>${esc(S.k)}<span class="n">${cnt[S.k]||0}</span></button>`).join('');
+  if(notionOk&&!fiches.length)$('nInfo').textContent='La base est vide pour l’instant : ajoutez une fiche dans Notion avec sa Ville et son Code postal, elle apparaîtra ici.';
+  else if(notionOk)$('nInfo').textContent='';
+  const {s,n}=scores();const top=Object.entries(s).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,8),mx=top[0]?.[1]||1;
+  $('rank').innerHTML=top.length?top.map(([d,v])=>`<li data-d="${d}"><span><b>${esc(d+' · '+DN[d])}</b> <span class="small">${plural(n[d].length,'fiche')}</span></span><span class="v">${v}</span><span class="bar" style="width:${(100*v/mx).toFixed(0)}%;background:${scaleColor(v)}"></span></li>`).join(''):'<li class="small" style="cursor:default">Aucune fiche placée pour l’instant.</li>';
+  const unp=fiches.filter(f=>f.prec!=='ville'&&f.prec!=='manuel'&&f.statut!=='Perdu');
+  $('unpPanel').hidden=!unp.length;
+  $('unp').innerHTML=unp.slice(0,30).map(f=>`<li><span>${esc(f.nom)}<br><span class="small">${esc([f.ville||'ville vide',f.cp||'CP vide'].join(' · '))}</span></span>${f.url?`<a class="small" href="${esc(f.url)}" target="_blank" rel="noopener">Ouvrir</a>`:''}</li>`).join('');
+  const clients=fiches.filter(f=>f.statut==='Client').length,deps=new Set(fiches.filter(f=>f.dep&&weight(f)>0).map(f=>f.dep));
+  $('kF').textContent=notionOk?fiches.length:'–';$('kC').textContent=notionOk?clients:'–';$('kD').textContent=notionOk?deps.size:'–';
+  $('kC').nextElementSibling.textContent=clients>1?'clients':'client';$('kF').nextElementSibling.textContent=fiches.length>1?'fiches Notion':'fiche Notion';
+  const trg=syncRegSelect();
+  $('poles').innerHTML=!trg.length?'<li class="small" style="cursor:default;display:block">Aucun département visé : ajoutez une zone dans le tableau « Zones visées ».</li>':POLES.filter(P=>st.reg==='*'?trg.includes(P.dep):P.dep===st.reg).sort((a,b)=>st.reg==='*'?b.pop-a.pop:a.rank-b.rank).slice(0,st.reg==='*'?18:6).map((P,i)=>{const nf=fichesIn(P),cl=nf.filter(f=>f.statut==='Client').length;
+    return `<li data-k="${P.dep}-${P.rank}"><span class="r">${st.reg==='*'?i+1:P.rank}</span><b>${esc(P.nom)} <span class="small">(${esc(P.dep)})</span></b><span class="pp">${fmtPop(P.pop)} hab.</span><span class="sf">${notionOk?(nf.length?plural(nf.length,'fiche')+' Notion'+(cl?', dont '+plural(cl,'client'):''):'Aucune fiche Notion'):'Fiches Notion : non chargées'}</span></li>`}).join('');
+  const tsel=TOURS.filter(T=>st.reg==='*'?trg.includes(T.dep):T.dep===st.reg).sort((a,b)=>b.lits-a.lits);
+  $('tours').innerHTML=!trg.length?'':tsel.slice(0,st.reg==='*'?40:30).map((T,i)=>{const nf=fichesIn(T);
+    return `<li data-t="${esc(T.dep+'|'+T.nom)}"><span class="r" style="color:var(--t1)">${i+1}</span><b>${esc(T.nom)} <span class="small">(${esc(T.dep)})</span></b><span class="pp">${fmtPop(T.lits)} lits</span><span class="sf">${T.coast&&!T.top?'Côtière · ':''}${notionOk?(nf.length?plural(nf.length,'fiche')+' Notion':'Aucune fiche Notion'):''}</span></li>`}).join('')+(tsel.length>(st.reg==='*'?40:30)?`<li class="small" style="cursor:default;display:block">+ ${tsel.length-(st.reg==='*'?40:30)} autres sur la carte</li>`:'');
+  const sp=$('selPanel');sp.hidden=!st.sel;
+  if(st.sel){$('selName').textContent=st.sel+' · '+DN[st.sel];const nf=(n[st.sel]||[]).length,nz=rows.filter(touchesSel).length;
+    $('selInfo').textContent=(REG[D2R[st.sel]]?.[0]||'')+' — '+plural(nf,'fiche')+' Notion (score '+(s[st.sel]||0)+'), '+plural(nz,'zone visée','zones visées')}
+  $('legendE').innerHTML='Contours : '+LV.map(v=>`<span style="white-space:nowrap"><i style="display:inline-block;width:14px;height:10px;border:3px solid ${v.c};border-radius:2px;vertical-align:-1px"></i> ${v.l}</span>`).join(' · ')+' (pointillé = via une région).'}
+
+/* ---------- tableau des zones visées ---------- */
+const zoneOpts='<option value="">—</option><optgroup label="Régions">'+Object.entries(REG).sort((a,b)=>a[1][0].localeCompare(b[1][0],'fr')).map(([c,[n]])=>`<option value="R:${c}">${esc(n)}</option>`).join('')+'</optgroup><optgroup label="Départements">'+Object.keys(DN).map(c=>`<option value="D:${c}">${c} · ${esc(DN[c])}</option>`).join('')+'</optgroup>';
+const lvOpts=LV.map(v=>`<option value="${v.k}">${v.l}</option>`).join('');
+const assOpts='<option value="">—</option>'+ASS.map(a=>`<option>${a}</option>`).join('');
+const dl=document.createElement('datalist');dl.id='cities';dl.innerHTML=CITY.map(c=>`<option value="${esc(c.key)}">`).join('');document.body.appendChild(dl);
+$('tableWrap').innerHTML=`<div class="scroll"><table class="stack"><thead><tr><th style="width:18%">Zone</th><th style="width:17%">Ville</th><th style="width:13%">Enjeu visé</th><th style="width:11%">Associé</th><th style="width:9%">Fiches Notion</th><th>Notes</th><th style="width:150px"><span class="small">Actions</span></th></tr></thead><tbody id="tb"></tbody></table></div><div class="empty" id="emptyBox" hidden></div>`;
+const trs=new Map();
+function mkRow(id){const tr=document.createElement('tr');tr.dataset.id=id;
+  tr.innerHTML=`<td class="z"></td><td class="v"></td><td class="n"></td><td class="a"></td><td class="num"></td><td class="no"></td><td class="rowacts"><button type="button" data-a="go" class="ghost">Voir</button></td>`;return tr}
+function fillRow(tr,r,sc){
+  const set=(c,t)=>{tr.querySelector(c).textContent=t||'—'};
+  set('.z',zoneLabel(r.zone));set('.v',r.ville?(r.ville+(r.lon==null?' (introuvable)':'')):'');set('.n',LV[LVI[r.niveau]??3].l);set('.a',r.associe);set('.no',r.note);
+  const ds=zoneDeps(r);let nf=0,sv=0;for(const d of ds){nf+=(sc.n[d]||[]).length;sv+=sc.s[d]||0}
+  tr.querySelector('td.num').textContent=nf?nf+' (score '+sv+')':'0';
+  tr.querySelector('td').style.boxShadow=`inset 4px 0 0 ${LV[LVI[r.niveau]??3].c}`;
+  tr.classList.toggle('hl',!!st.sel&&touchesSel(r))}
+function renderTable(){
+  const tb=$('tb'),sc=scores(),list=rows.filter(r=>rowVisible(r)&&touchesSel(r)).sort((a,b)=>(LVI[a.niveau]??3)-(LVI[b.niveau]??3)||zoneLabel(a.zone).localeCompare(zoneLabel(b.zone),'fr')||(a.cree||0)-(b.cree||0));
+  const keep=new Set(list.map(r=>r.id));
+  for(const[id,tr]of trs)if(!keep.has(id)){if(tr.contains(document.activeElement)&&rows.some(r=>r.id===id)){keep.add(id);list.push(rows.find(r=>r.id===id));continue}tr.remove();trs.delete(id)}
+  let prev=null;
+  for(const r of list){let tr=trs.get(r.id);if(!tr){tr=mkRow(r.id);trs.set(r.id,tr)}fillRow(tr,r,sc);
+    const want=prev?prev.nextSibling:tb.firstChild;if(tr!==want&&!tr.contains(document.activeElement))tb.insertBefore(tr,want);else if(!tr.parentNode)tb.appendChild(tr);prev=tr}
+  const eb=$('emptyBox');eb.hidden=list.length>0;
+  if(!list.length)eb.textContent=rows.length?'Aucune zone ne correspond aux filtres ou au département sélectionné.':'Aucune zone visée pour l’instant.'}
+function render(){renderSide();renderTable();drawOverlay()}
+
+$('tb').addEventListener('input',e=>{const el=e.target,tr=el.closest('tr');if(!tr||!el.dataset.f)return;const f=el.dataset.f;
+  if(f==='ville'){const c=findCity(el.value);const r=rows.find(x=>x.id===tr.dataset.id);
+    if(c){const ch={ville:c.nom,dep:c.dep,lon:c.lon,lat:c.lat,place:'auto'};if(!r?.zone)ch.zone='D:'+c.dep;edit(tr.dataset.id,ch,false);return}
+    const keepManual=r&&r.place==='manuel'&&r.ville===el.value.trim();
+    edit(tr.dataset.id,keepManual?{ville:el.value.trim()}:{ville:el.value.trim(),lon:null,lat:null,dep:'',place:''},false);return}
+  if(f==='note')edit(tr.dataset.id,{note:el.value},false)});
+$('tb').addEventListener('change',e=>{const el=e.target,tr=el.closest('tr');if(!tr||!el.dataset.f)return;const f=el.dataset.f;
+  if(f==='zone'||f==='niveau'||f==='associe')edit(tr.dataset.id,{[f]:el.value},true);if(f==='ville'||f==='note')flush(tr.dataset.id)});
+$('tb').addEventListener('click',e=>{const b=e.target.closest('button[data-a]');if(!b)return;const id=b.closest('tr').dataset.id,r=rows.find(x=>x.id===id);if(!r)return;
+  if(b.dataset.a==='place')startPlacing('row',id,r.ville);
+  if(b.dataset.a==='go'){if(r.lon!=null)fitBox(r.lon*K-60,-r.lat-45,r.lon*K+60,-r.lat+45,0);else{const ds=zoneDeps(r);if(ds.length){if(ds.length===1)select(ds[0]);const bx=ds.map(d=>DEP[d].box);fitBox(Math.min(...bx.map(b=>b[0])),Math.min(...bx.map(b=>b[1])),Math.max(...bx.map(b=>b[2])),Math.max(...bx.map(b=>b[3])),ds.length>1?.1:.5)}}
+    fig.scrollIntoView({behavior:'smooth',block:'center'})}
+  if(b.dataset.a==='del'){if(b.dataset.armed)remove(id);else{b.dataset.armed='1';b.textContent='Confirmer ?';b.classList.remove('ghost');setTimeout(()=>{if(b.isConnected){delete b.dataset.armed;b.textContent='Supprimer';b.classList.add('ghost')}},3500)}}});
+
+/* ---------- données partagées ---------- */
+const FIELDS=['zone','ville','dep','lon','lat','place','niveau','associe','note','cree'];
+function clean(r){const o={};for(const f of FIELDS)o[f]=r[f]??(f==='lon'||f==='lat'?null:'');o.niveau=o.niveau||'explo';o.cree=r.cree||Date.now();o.maj=new Date().toISOString();return o}
+function edit(id,ch,now){const r=rows.find(x=>x.id===id);if(!r)return;Object.assign(r,ch);dirty[id]=r;render();clearTimeout(timers[id]);if(now)flush(id);else timers[id]=setTimeout(()=>flush(id),700)}
+function flush(id){clearTimeout(timers[id]);const r=dirty[id];if(!r)return;if(!col){delete dirty[id];return}
+  const data=clean(r);chain[id]=(chain[id]||Promise.resolve()).then(()=>col.doc(id).set(data)).then(()=>{if(dirty[id]===r)delete dirty[id];status()},err).catch(()=>{})}
+function addRow(init={}){if(readOnly)return;const id='z'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  const r={id,zone:'',ville:'',niveau:'explo',associe:'',note:'',lon:null,lat:null,dep:'',place:'',cree:Date.now(),...init};rows.push(r);dirty[id]=r;render();flush(id);
+  setTimeout(()=>{const el=trs.get(id)?.querySelector(init.zone?'[data-f=ville]':'[data-f=zone]');el?.focus();el?.scrollIntoView({block:'center'})},30)}
+function remove(id){rows=rows.filter(x=>x.id!==id);delete dirty[id];clearTimeout(timers[id]);render();if(col)chain[id]=(chain[id]||Promise.resolve()).then(()=>col.doc(id).delete()).catch(err)}
+function err(e){const c=e?.code;if(c==='invalid_argument'){readOnly=true;status('Tableau en lecture seule');render()}else if(c==='quota_exceeded')status('Tableau : base pleine');else status('Tableau hors ligne')}
+function status(t){$('sync').textContent=t||(shared?'Tableau partagé · à jour':'Tableau : aperçu local')}
+
+$('copyCsv').onclick=async()=>{const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const sc=scores();
+  const csv=['Zone;Ville;Enjeu visé;Associé;Fiches Notion;Score Notion;Notes'].concat(rows.slice().sort((a,b)=>(LVI[a.niveau]??3)-(LVI[b.niveau]??3)).map(r=>{const ds=zoneDeps(r);let nf=0,sv=0;for(const d of ds){nf+=(sc.n[d]||[]).length;sv+=sc.s[d]||0}
+    return [zoneLabel(r.zone),r.ville,LV[LVI[r.niveau]??3].l,r.associe,nf,sv,r.note].map(q).join(';')})).join('\n');
+  try{await navigator.clipboard.writeText(csv);$('copyCsv').textContent='Copié';setTimeout(()=>$('copyCsv').textContent='Copier en CSV',1800)}
+  catch{const t=$('csvBox');t.style.display='block';t.value=csv;t.focus();t.select()}};
+
+render();viewSW();
+(async()=>{
+  readOnly=true;
+  const LVMAP={'Cœur de zone':'coeur','Prioritaire':'prio','À développer':'dev','À explorer':'explo'};
+  try{
+    const d=await fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
+    fiches=(d.clients||[]).map(toFiche);notionOk=true;
+    rows=(d.zones||[]).map((z,i)=>{const P=z.properties||z;const g=k=>flat(P[k]);const type=g('Type de zone'),code=g('Code').trim().toUpperCase(),ville=g('Ville').trim();
+      let zone='',dep='';
+      if(type==='Région'&&REG[code])zone='R:'+code;
+      else if(type==='Ville'){dep=cpDep(code)||'';zone=dep?'D:'+dep:''}
+      else{const c=code.padStart(2,'0');if(DN[c]){zone='D:'+c;dep=c}}
+      const r={id:'n'+i,zone,ville:ville||(type==='Ville'?g('Zone'):''),dep,niveau:LVMAP[g('Enjeu')]||'explo',associe:g('Associé'),note:g('Notes'),cree:i,url:z.url||''};
+      if(r.ville){const cand=NIDX[norm(r.ville)]||[];const c=(r.dep?cand.find(x=>x.dep===r.dep):null)||(cand.length===1?cand[0]:null);if(c){r.lon=c.lon;r.lat=c.lat;r.dep=c.dep;if(!r.zone)r.zone='D:'+c.dep}}
+      return r});
+    const when=d.generated?new Date(d.generated):null;
+    nStatus('','Notion : '+plural(fiches.length,'fiche')+(when?' · '+when.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})+' '+when.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):''));
+    $('sync').textContent=plural(rows.length,'zone visée','zones visées');
+    render();viewFit();
+  }catch(e){nStatus('','Données indisponibles');$('nInfo').textContent='Le fichier de données n’a pas pu être chargé ('+e.message+').';render()}
+})();
+}
+</script>
+</body>
+</html>
