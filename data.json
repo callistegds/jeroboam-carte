@@ -1,6 +1,5351 @@
 {
-"generated": "2026-12-02T05:47:48+00:00",
-"clients": [],
+"generated": "2026-12-03T05:48:48+00:00",
+"clients": [
+{
+"Nom": "Comptoir des Vignes (Toulouse)",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81089244e4ea9fdfd609"
+},
+{
+"Nom": "Le 71",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Saint Clar De Rivière",
+"Code postal": "31600",
+"url": "https://app.notion.com/p/42ab1ed9333b8108bfbed7bcce4915f4"
+},
+{
+"Nom": "LES VIGNES TOLOSANE",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Villeneuve Tolosane",
+"Code postal": "31270",
+"url": "https://app.notion.com/p/42ab1ed9333b811a93e3e64ee87ac7ca"
+},
+{
+"Nom": "Amiel Caves",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31400",
+"url": "https://app.notion.com/p/42ab1ed9333b811bbf02f978afcd9097"
+},
+{
+"Nom": "Le Temps des Vendanges",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31300",
+"url": "https://app.notion.com/p/42ab1ed9333b811f811def80ffde6259"
+},
+{
+"Nom": "Vinéa",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "L'Union",
+"Code postal": "31240",
+"url": "https://app.notion.com/p/42ab1ed9333b812393c0f72cab284234"
+},
+{
+"Nom": "Le Tire Bouchon",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b8126945cd23d51dcd69c"
+},
+{
+"Nom": "Le Choix du Vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Lys",
+"Code postal": "31470",
+"url": "https://app.notion.com/p/42ab1ed9333b812bbf64c1165206e1d4"
+},
+{
+"Nom": "Le Comptoir des Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b8135a145da01e5691afa"
+},
+{
+"Nom": "La Vigneronne",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31300",
+"url": "https://app.notion.com/p/42ab1ed9333b8136bc59ed705a70ad3f"
+},
+{
+"Nom": "La Place des Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Montrabé",
+"Code postal": "31850",
+"url": "https://app.notion.com/p/42ab1ed9333b8139b04dc8fd2304613e"
+},
+{
+"Nom": "La Vinothèque (Toulouse)",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81419dbae25d85162ee9"
+},
+{
+"Nom": "NDV LABARTHE",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Labarthe Sur Lèze",
+"Code postal": "31860",
+"url": "https://app.notion.com/p/42ab1ed9333b814aafd2e7f055fd8bb7"
+},
+{
+"Nom": "LE VIN'S BAR",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Valentine",
+"Code postal": "31800",
+"url": "https://app.notion.com/p/42ab1ed9333b814bb0c1fb9050c46e32"
+},
+{
+"Nom": "Aux Élixirs d'Aline",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Villefranche De Lauragais",
+"Code postal": "31290",
+"url": "https://app.notion.com/p/42ab1ed9333b815a9aacd97117cf90c4"
+},
+{
+"Nom": "PINARD",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Montjoire",
+"Code postal": "31380",
+"url": "https://app.notion.com/p/42ab1ed9333b815cb526fe89bbf85871"
+},
+{
+"Nom": "Vintage Select",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b815e8ea3d33a7947f69e"
+},
+{
+"Nom": "La Cave de César",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31400",
+"url": "https://app.notion.com/p/42ab1ed9333b816183a7dda28acc9ce2"
+},
+{
+"Nom": "Cave A Lier",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Mondonville",
+"Code postal": "31700",
+"url": "https://app.notion.com/p/42ab1ed9333b816b8ce8c9598908ec34"
+},
+{
+"Nom": "VIGNES & CEPAGES",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Grenade",
+"Code postal": "31330",
+"url": "https://app.notion.com/p/42ab1ed9333b816ea2deda99a7e6225e"
+},
+{
+"Nom": "La Chèvre à Deux Becs",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Toulouse",
+"Code postal": "31100",
+"url": "https://app.notion.com/p/42ab1ed9333b8172bd97cb57c799c66b"
+},
+{
+"Nom": "La Cave de Natha'lys",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "L'Isle En Dodon",
+"Code postal": "31230",
+"url": "https://app.notion.com/p/42ab1ed9333b817aafd9f2c6e6230435"
+},
+{
+"Nom": "Nature&vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Tournefeuille",
+"Code postal": "31170",
+"url": "https://app.notion.com/p/42ab1ed9333b817dbe86e5e92768a5e2"
+},
+{
+"Nom": "Vins D'une Oreille",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31500",
+"url": "https://app.notion.com/p/42ab1ed9333b817e87cae418d06d16d6"
+},
+{
+"Nom": "MA PETITE CAVE (Muret)",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Muret",
+"Code postal": "31600",
+"url": "https://app.notion.com/p/42ab1ed9333b818ca368d21575bcdaa8"
+},
+{
+"Nom": "NABUCHODONOSOR",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b818dbddad3c939785aeb"
+},
+{
+"Nom": "Les Pinardiers (Chai Vincent)",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b818eafa4d6be82d5bf68"
+},
+{
+"Nom": "Winebox Prestige",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "L'Union",
+"Code postal": "31240",
+"url": "https://app.notion.com/p/42ab1ed9333b8190a377c356751c70ab"
+},
+{
+"Nom": "La Cave de Facécile",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Colomiers",
+"Code postal": "31770",
+"url": "https://app.notion.com/p/42ab1ed9333b8191812ac645479556d5"
+},
+{
+"Nom": "Des Bouchons",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31100",
+"url": "https://app.notion.com/p/42ab1ed9333b81918f6acbff7f0e0468"
+},
+{
+"Nom": "Les Vins De La Cour",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31400",
+"url": "https://app.notion.com/p/42ab1ed9333b819ea6abed3eb8f61743"
+},
+{
+"Nom": "Les 1001 Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Ramonville-Saint-Agne",
+"Code postal": "31520",
+"url": "https://app.notion.com/p/42ab1ed9333b81a48985f40e90c84301"
+},
+{
+"Nom": "LES VIGNES A'K",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lévignac",
+"Code postal": "31530",
+"url": "https://app.notion.com/p/42ab1ed9333b81a683b0ffed855b1946"
+},
+{
+"Nom": "L'Envie",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81afb567c39ae3bf7917"
+},
+{
+"Nom": "O les Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Portet Sur Garonne",
+"Code postal": "31120",
+"url": "https://app.notion.com/p/42ab1ed9333b81b0a651d661207fd244"
+},
+{
+"Nom": "ORIGIN",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81b281f3e34e9d3f8fd7"
+},
+{
+"Nom": "Cave Mr Pepin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81b491aeed9cace25501"
+},
+{
+"Nom": "SOULAN",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81b4aededc19b74f55d1"
+},
+{
+"Nom": "La Cave de Victor Hugo",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81bf804ecad4549fd34c"
+},
+{
+"Nom": "CAVE NECTAR",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Léguevin",
+"Code postal": "31490",
+"url": "https://app.notion.com/p/42ab1ed9333b81c0b8fbde919b15a677"
+},
+{
+"Nom": "L'Univers Des Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31500",
+"url": "https://app.notion.com/p/42ab1ed9333b81c5b41bd6551e854824"
+},
+{
+"Nom": "Comptoir Bacchus & Epicure",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Revel",
+"Code postal": "31250",
+"url": "https://app.notion.com/p/42ab1ed9333b81d9b668f37f228b8d61"
+},
+{
+"Nom": "La Cave du Busca",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31400",
+"url": "https://app.notion.com/p/42ab1ed9333b81df947ae90f984eb4c5"
+},
+{
+"Nom": "La Boutique des Saveurs",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81e79025ed0e8f0a6c01"
+},
+{
+"Nom": "Div Vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Grenade",
+"Code postal": "31330",
+"url": "https://app.notion.com/p/42ab1ed9333b81e7b95afed230b64c9c"
+},
+{
+"Nom": "Glass And Mug",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Cornebarrieu",
+"Code postal": "31700",
+"url": "https://app.notion.com/p/42ab1ed9333b81edbb3cef646de94514"
+},
+{
+"Nom": "O Vins D'occitanie",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Donneville",
+"Code postal": "31450",
+"url": "https://app.notion.com/p/42ab1ed9333b81f4a4f0d611df841f02"
+},
+{
+"Nom": "CAVE SAINT ETIENNE",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81f791e1cf178459989c"
+},
+{
+"Nom": "Cave la Grappe",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Gaudens",
+"Code postal": "31800",
+"url": "https://app.notion.com/p/42ab1ed9333b81ffa6d4cd4a2cd96022"
+},
+{
+"Nom": "LE PHILEAS FOGG",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Villeneuve Sur Lot",
+"Code postal": "47300",
+"url": "https://app.notion.com/p/42ab1ed9333b8106b4f3fdbff5f367a6"
+},
+{
+"Nom": "VINS ET SERVICES",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Issigeac",
+"Code postal": "24560",
+"url": "https://app.notion.com/p/42ab1ed9333b810893b2de19698a663e"
+},
+{
+"Nom": "LA COQUILLE DE SAINT ANTOINE",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Antoine",
+"Code postal": "32340",
+"url": "https://app.notion.com/p/42ab1ed9333b81098f3fc809cf0af291"
+},
+{
+"Nom": "Lou Tiratap",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Montignac Lascaux",
+"Code postal": "24290",
+"url": "https://app.notion.com/p/42ab1ed9333b8113b195e86a44a949bb"
+},
+{
+"Nom": "Le Comptoir de Blagnac",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Blagnac",
+"Code postal": "31700",
+"url": "https://app.notion.com/p/42ab1ed9333b811a854ec84704bf7f67"
+},
+{
+"Nom": "Le Cabanon des Vignes",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Auterive",
+"Code postal": "31190",
+"url": "https://app.notion.com/p/42ab1ed9333b811d81cbc47a7c6a2471"
+},
+{
+"Nom": "Le Bouchon Lelise",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Sarlat La Canéda",
+"Code postal": "24200",
+"url": "https://app.notion.com/p/42ab1ed9333b81239b4bf06200138875"
+},
+{
+"Nom": "La Compagnie Des Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Moncorneil Grazan",
+"Code postal": "32260",
+"url": "https://app.notion.com/p/42ab1ed9333b812592d1f5b2c5bab1d0"
+},
+{
+"Nom": "In Vino Fredo",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Balma",
+"Code postal": "31130",
+"url": "https://app.notion.com/p/42ab1ed9333b81259b3ef5d733e0ed45"
+},
+{
+"Nom": "La Table de la Vinothèque",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Beynac Et Cazenac",
+"Code postal": "24220",
+"url": "https://app.notion.com/p/42ab1ed9333b813085e9fb95c997a574"
+},
+{
+"Nom": "Cave d'Eymet",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Eymet",
+"Code postal": "24500",
+"url": "https://app.notion.com/p/42ab1ed9333b81369205fe0eed60d8a9"
+},
+{
+"Nom": "L'Estanquet des Saveurs",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Aspet",
+"Code postal": "31160",
+"url": "https://app.notion.com/p/42ab1ed9333b813982dbe32e32f54af4"
+},
+{
+"Nom": "La Cave De Louise",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Auch",
+"Code postal": "32000",
+"url": "https://app.notion.com/p/42ab1ed9333b813b85a0d1574c31ebde"
+},
+{
+"Nom": "Vins Et Plaisirs",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Tonneins",
+"Code postal": "47400",
+"url": "https://app.notion.com/p/42ab1ed9333b813eab92e3c11ace2f87"
+},
+{
+"Nom": "Le Rouge et Le Blanc",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Auterive",
+"Code postal": "31190",
+"url": "https://app.notion.com/p/42ab1ed9333b81428befd06f43abd553"
+},
+{
+"Nom": "Pablo Peiro",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Veyrines De Domme",
+"Code postal": "24250",
+"url": "https://app.notion.com/p/42ab1ed9333b814488b9cae301641d2e"
+},
+{
+"Nom": "Guillot Emeric",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Nérac",
+"Code postal": "47600",
+"url": "https://app.notion.com/p/42ab1ed9333b81479eccea64b43c0e6b"
+},
+{
+"Nom": "CAVE LES CANONS",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "L'Isle Jourdain",
+"Code postal": "32600",
+"url": "https://app.notion.com/p/42ab1ed9333b815b924cee8e17c22f2f"
+},
+{
+"Nom": "La Cave de la Baïse",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Condom",
+"Code postal": "32100",
+"url": "https://app.notion.com/p/42ab1ed9333b81659a3dc62509b04a03"
+},
+{
+"Nom": "Chai Arnaud",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Astier",
+"Code postal": "24110",
+"url": "https://app.notion.com/p/42ab1ed9333b816b91aef187cf14ad87"
+},
+{
+"Nom": "Le Chai Bordin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Périgueux",
+"Code postal": "24000",
+"url": "https://app.notion.com/p/42ab1ed9333b8174af47c8de5783827f"
+},
+{
+"Nom": "De La Terre au Verre SCEP",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lectoure",
+"Code postal": "32700",
+"url": "https://app.notion.com/p/42ab1ed9333b81769d8bd1f1b33f9845"
+},
+{
+"Nom": "D'Hier A Aujourd'Hui",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Samatan",
+"Code postal": "32130",
+"url": "https://app.notion.com/p/42ab1ed9333b817f95dbd5e625b207b2"
+},
+{
+"Nom": "Chai Et Rasade",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Duras",
+"Code postal": "47120",
+"url": "https://app.notion.com/p/42ab1ed9333b81819897ce0e394bdee2"
+},
+{
+"Nom": "Cave des Couteliers",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Nontron",
+"Code postal": "24300",
+"url": "https://app.notion.com/p/42ab1ed9333b818585e9f2b7bc2ee6ea"
+},
+{
+"Nom": "Roxane Et Cyrano",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Cénac Et Saint Julien",
+"Code postal": "24250",
+"url": "https://app.notion.com/p/42ab1ed9333b8185ba5bf2cd6799358d"
+},
+{
+"Nom": "Les Délices de Rocheclaire",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Thiviers",
+"Code postal": "24800",
+"url": "https://app.notion.com/p/42ab1ed9333b8189b6b9fde158567dc6"
+},
+{
+"Nom": "La Cave de la Tour",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "L'Isle Jourdain",
+"Code postal": "32600",
+"url": "https://app.notion.com/p/42ab1ed9333b818e8f17cda6066c9504"
+},
+{
+"Nom": "Cave Le Chabrol",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Mussidan",
+"Code postal": "24400",
+"url": "https://app.notion.com/p/42ab1ed9333b81908ba8d4403f5e1ebc"
+},
+{
+"Nom": "Cave Buissonnaise",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Le Buisson De Cadouin",
+"Code postal": "24480",
+"url": "https://app.notion.com/p/42ab1ed9333b8192878eea9e0c305996"
+},
+{
+"Nom": "La Pierre A Sel",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bagnères De Luchon",
+"Code postal": "31110",
+"url": "https://app.notion.com/p/42ab1ed9333b819a8466e7d01d58727e"
+},
+{
+"Nom": "Le verre de Trop",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Caraman",
+"Code postal": "31460",
+"url": "https://app.notion.com/p/42ab1ed9333b81a7b2b4fd8fe85c7253"
+},
+{
+"Nom": "Chez Lucien",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Auch",
+"Code postal": "32000",
+"url": "https://app.notion.com/p/42ab1ed9333b81a9bd32c2318dfce93b"
+},
+{
+"Nom": "Cave Luc Chognot",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Surgères",
+"Code postal": "17700",
+"url": "https://app.notion.com/p/42ab1ed9333b81b3a167d29edb616945"
+},
+{
+"Nom": "ELLE VIT",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Périgueux",
+"Code postal": "24000",
+"url": "https://app.notion.com/p/42ab1ed9333b81c2a6fdeef15a5df99f"
+},
+{
+"Nom": "L'Art Et Le Vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bergerac",
+"Code postal": "24100",
+"url": "https://app.notion.com/p/42ab1ed9333b81ca84f1c5aa860d6b67"
+},
+{
+"Nom": "StephConti",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Saint Pierre De Clairac",
+"Code postal": "47270",
+"url": "https://app.notion.com/p/42ab1ed9333b81cdb75bfebd0946f363"
+},
+{
+"Nom": "Saveurs Du Vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Marmande",
+"Code postal": "47200",
+"url": "https://app.notion.com/p/42ab1ed9333b81d0b43bcc2e119e0da4"
+},
+{
+"Nom": "Vinissim'O",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Le Passage D'Agen",
+"Code postal": "47520",
+"url": "https://app.notion.com/p/42ab1ed9333b81d19afef1abfd2d58f1"
+},
+{
+"Nom": "Cave Montponnaise",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Montpon Ménestérol",
+"Code postal": "24700",
+"url": "https://app.notion.com/p/42ab1ed9333b81d8b5a4db1f8c88be94"
+},
+{
+"Nom": "Cave Du Tocanais",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Tocane Saint Apre",
+"Code postal": "24350",
+"url": "https://app.notion.com/p/42ab1ed9333b81de9d09e04f50329794"
+},
+{
+"Nom": "A la Vigne (Périgueux)",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Périgueux",
+"Code postal": "24000",
+"url": "https://app.notion.com/p/42ab1ed9333b81e3997adbda9aaaa9be"
+},
+{
+"Nom": "Opéra Vinalis (Gimont)",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Gimont",
+"Code postal": "32200",
+"url": "https://app.notion.com/p/42ab1ed9333b81e3a5e3ef57b81cc6fd"
+},
+{
+"Nom": "Bar à vin Chai Ben",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Miélan",
+"Code postal": "32170",
+"url": "https://app.notion.com/p/42ab1ed9333b81e6bb10e4ab0260c80d"
+},
+{
+"Nom": "LA NATIONALE VINS ET BIERES",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Fleurance",
+"Code postal": "32500",
+"url": "https://app.notion.com/p/42ab1ed9333b81e7bf45c7c3cb7acb8e"
+},
+{
+"Nom": "Le Cul de Bouteille",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Aussonne",
+"Code postal": "31840",
+"url": "https://app.notion.com/p/42ab1ed9333b81ef9c09e13377b12806"
+},
+{
+"Nom": "Frédéric Darolles",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Gimont",
+"Code postal": "32200",
+"url": "https://app.notion.com/p/42ab1ed9333b81f29a3df94da39336a5"
+},
+{
+"Nom": "Cave De L'évêché",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Mirande",
+"Code postal": "32300",
+"url": "https://app.notion.com/p/42ab1ed9333b81f38945da15749af58c"
+},
+{
+"Nom": "Richard Pyle",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Barran",
+"Code postal": "32350",
+"url": "https://app.notion.com/p/42ab1ed9333b81fca856f1f0e0eabfed"
+},
+{
+"Nom": "Bacchus Et Cie",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b810298c9d9ef31ead236"
+},
+{
+"Nom": "BUVEUR DE VIN",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b8105814fe6e13d8f8bf8"
+},
+{
+"Nom": "A la Bonne Cave",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Rochefort",
+"Code postal": "17300",
+"url": "https://app.notion.com/p/42ab1ed9333b810ab0a4e38ce09ce5bb"
+},
+{
+"Nom": "Thunevin Girondins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b810c955ae33d3dc1132f"
+},
+{
+"Nom": "Le Relais Des Vignes",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Rochefort",
+"Code postal": "17300",
+"url": "https://app.notion.com/p/42ab1ed9333b8115a41ff9af58a9f03e"
+},
+{
+"Nom": "La Kylix",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Pierre D'Oléron",
+"Code postal": "17310",
+"url": "https://app.notion.com/p/42ab1ed9333b8118bef0ea5c1f920b5b"
+},
+{
+"Nom": "Le Cha'bernet",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Montendre",
+"Code postal": "17130",
+"url": "https://app.notion.com/p/42ab1ed9333b811ab0d3e323d3f67a19"
+},
+{
+"Nom": "La P'Tite Cave De Breuillet",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Breuillet",
+"Code postal": "17920",
+"url": "https://app.notion.com/p/42ab1ed9333b8120a5c5c9758fd138d0"
+},
+{
+"Nom": "Lerouge Aux Levres",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b8122b735d0293cd9f272"
+},
+{
+"Nom": "La Cave de Lulud",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Vivien De Médoc",
+"Code postal": "33590",
+"url": "https://app.notion.com/p/42ab1ed9333b81249b88e1acebe4045b"
+},
+{
+"Nom": "Vins Rebelles",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Talence",
+"Code postal": "33400",
+"url": "https://app.notion.com/p/42ab1ed9333b8124a606f93fd106b7ea"
+},
+{
+"Nom": "LA CAVE DE L'ESTUAIRE",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saujon",
+"Code postal": "17600",
+"url": "https://app.notion.com/p/42ab1ed9333b8130a8f4e53ac07a170e"
+},
+{
+"Nom": "La Parcelle",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Talence",
+"Code postal": "33400",
+"url": "https://app.notion.com/p/42ab1ed9333b81348e4efca483e53ddc"
+},
+{
+"Nom": "Cav'Halles",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Aigrefeuille D'Aunis",
+"Code postal": "17290",
+"url": "https://app.notion.com/p/42ab1ed9333b813c84c9e18663547147"
+},
+{
+"Nom": "La Cave du Sommelier",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Médard En Jalles",
+"Code postal": "33160",
+"url": "https://app.notion.com/p/42ab1ed9333b813cb883fbddc02df5e6"
+},
+{
+"Nom": "DU NEZ ET DES PAPILLES",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Saint Martin De Ré",
+"Code postal": "17410",
+"url": "https://app.notion.com/p/42ab1ed9333b8140ab0af9d74209da2f"
+},
+{
+"Nom": "ALMAFLO",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Vendays Montalivet",
+"Code postal": "33930",
+"url": "https://app.notion.com/p/42ab1ed9333b814eaa70dc30afab64f6"
+},
+{
+"Nom": "La Cave De La Rochelle",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b8153aaedfa69d6da2bb7"
+},
+{
+"Nom": "Cave L'Oenophile",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Sulpice Et Cameyrac",
+"Code postal": "33450",
+"url": "https://app.notion.com/p/42ab1ed9333b81568e15c52d7f2079ca"
+},
+{
+"Nom": "Les Assoiffés !",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Le Bois-Plage-en-Ré",
+"Code postal": "17580",
+"url": "https://app.notion.com/p/42ab1ed9333b815a9b73df20b58253a9"
+},
+{
+"Nom": "La Cave (La Rochelle)",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b815f84e7e75a37e04171"
+},
+{
+"Nom": "La Cave Rose Rouge Et Blanc",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Aytré",
+"Code postal": "17440",
+"url": "https://app.notion.com/p/42ab1ed9333b8161b842ff25764f2f19"
+},
+{
+"Nom": "Phildange",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Saintes",
+"Code postal": "17100",
+"url": "https://app.notion.com/p/42ab1ed9333b816a894ec9472de025fb"
+},
+{
+"Nom": "GUERRY SASU",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Tauriac",
+"Code postal": "33710",
+"url": "https://app.notion.com/p/42ab1ed9333b816a90a8ef3fdf1dfd3a"
+},
+{
+"Nom": "René Marchand",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Thomas De Conac",
+"Code postal": "17150",
+"url": "https://app.notion.com/p/42ab1ed9333b816ea39cea679a6dbd35"
+},
+{
+"Nom": "Maham",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b816ea47ef6a6dad87de0"
+},
+{
+"Nom": "La Cave Bertrand",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Soulac Sur Mer",
+"Code postal": "33780",
+"url": "https://app.notion.com/p/42ab1ed9333b8170b2a5cc9c46eabbe8"
+},
+{
+"Nom": "Vignobles et Châteaux",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b817394cbe73a6379c2e9"
+},
+{
+"Nom": "CHEZ BERTRAND",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b817aa802df2ca939a1ab"
+},
+{
+"Nom": "La Cave De Salles",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Salles",
+"Code postal": "33770",
+"url": "https://app.notion.com/p/42ab1ed9333b817fa218c92c38f37abb"
+},
+{
+"Nom": "Gare Aux Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Rochefort",
+"Code postal": "17300",
+"url": "https://app.notion.com/p/42ab1ed9333b8187b187d40bae32153d"
+},
+{
+"Nom": "Le Sauternes des Châteaux",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Sauternes",
+"Code postal": "33210",
+"url": "https://app.notion.com/p/42ab1ed9333b8188801ee3faee71f5a5"
+},
+{
+"Nom": "La Cave De Pascal",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Villenave D'Ornon",
+"Code postal": "33140",
+"url": "https://app.notion.com/p/42ab1ed9333b8189a93cfca0294722a7"
+},
+{
+"Nom": "Secret de Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saintes",
+"Code postal": "17100",
+"url": "https://app.notion.com/p/42ab1ed9333b818a9134ea55420abbad"
+},
+{
+"Nom": "Plaisirs Du Vin (Puilboreau)",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Puilboreau",
+"Code postal": "17138",
+"url": "https://app.notion.com/p/42ab1ed9333b818f86dcd4eb1b394273"
+},
+{
+"Nom": "Cave Cahuc",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Soulac Sur Mer",
+"Code postal": "33780",
+"url": "https://app.notion.com/p/42ab1ed9333b8199aad2d62396f446e4"
+},
+{
+"Nom": "Terres Millésimées",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b81a184bff3dc3724977b"
+},
+{
+"Nom": "La Cave A Part",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Talence",
+"Code postal": "33400",
+"url": "https://app.notion.com/p/42ab1ed9333b81a9a346d20b6e09ec7b"
+},
+{
+"Nom": "Les Celliers",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Médard D'Aunis",
+"Code postal": "17220",
+"url": "https://app.notion.com/p/42ab1ed9333b81aab670ece856c3bd35"
+},
+{
+"Nom": "O 5 Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Sainte Soulle",
+"Code postal": "17220",
+"url": "https://app.notion.com/p/42ab1ed9333b81b681a5e4092d502e01"
+},
+{
+"Nom": "La Cave Des Demoiselles",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Rochefort",
+"Code postal": "17300",
+"url": "https://app.notion.com/p/42ab1ed9333b81b98048e7804e7dc344"
+},
+{
+"Nom": "L'Armateur des Vins",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b81c490c1f405e424664c"
+},
+{
+"Nom": "Cave De Noailles",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Médard En Jalles",
+"Code postal": "33160",
+"url": "https://app.notion.com/p/42ab1ed9333b81c8b735c5e1bcbae28e"
+},
+{
+"Nom": "LAAG",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "La Brée Les Bains",
+"Code postal": "17840",
+"url": "https://app.notion.com/p/42ab1ed9333b81d084f7d028e5f7da87"
+},
+{
+"Nom": "Chez Tonton, la Cave Épicurienne",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saujon",
+"Code postal": "17600",
+"url": "https://app.notion.com/p/42ab1ed9333b81d0a72aca8a0ced2033"
+},
+{
+"Nom": "Au Cellier",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Talence",
+"Code postal": "33400",
+"url": "https://app.notion.com/p/42ab1ed9333b81d282d1fdcceb849306"
+},
+{
+"Nom": "Comptoir des Vignes",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Dompierre Sur Mer",
+"Code postal": "17139",
+"url": "https://app.notion.com/p/42ab1ed9333b81d39fe3ec703671b284"
+},
+{
+"Nom": "DOCK DU VIN (Saint-Médard)",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Médard En Jalles",
+"Code postal": "33160",
+"url": "https://app.notion.com/p/42ab1ed9333b81d7859fee3010aed934"
+},
+{
+"Nom": "Ré'Zins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Martin De Ré",
+"Code postal": "17410",
+"url": "https://app.notion.com/p/42ab1ed9333b81d8ae1cdf28de3a104b"
+},
+{
+"Nom": "Autour Du Vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Sainte Colombe",
+"Code postal": "33350",
+"url": "https://app.notion.com/p/42ab1ed9333b81df9868d652581629a7"
+},
+{
+"Nom": "CHAI MORICE",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Breuillet",
+"Code postal": "17920",
+"url": "https://app.notion.com/p/42ab1ed9333b81e296b9f57010a8ff25"
+},
+{
+"Nom": "La Cave de Jean Luc",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saintes",
+"Code postal": "17100",
+"url": "https://app.notion.com/p/42ab1ed9333b81e6a9f3ce637df5d1eb"
+},
+{
+"Nom": "Cave Marli",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b81e78639cba54734e487"
+},
+{
+"Nom": "La Grappe de Rompsay",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b81eaa538f8fb4df1f42b"
+},
+{
+"Nom": "La Part des Anges",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "La Couarde Sur Mer",
+"Code postal": "17670",
+"url": "https://app.notion.com/p/42ab1ed9333b81eaaa99fc8714540c58"
+},
+{
+"Nom": "Au Panier Gourmand",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Saint Jean D'Angély",
+"Code postal": "17400",
+"url": "https://app.notion.com/p/42ab1ed9333b81eb9afbf8367430d20f"
+},
+{
+"Nom": "L'Ambassade Du Vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Puilboreau",
+"Code postal": "17138",
+"url": "https://app.notion.com/p/42ab1ed9333b81f09189d18903bd21a4"
+},
+{
+"Nom": "La Joie Du Vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b81f7be08d3a2ee4b910b"
+},
+{
+"Nom": "Sébastien Coularis",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Valeyrac",
+"Code postal": "33340",
+"url": "https://app.notion.com/p/42ab1ed9333b81f98beee9d78d78d156"
+},
+{
+"Nom": "Aux Tours Des Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b81fc9edbd7d0ba6018a1"
+},
+{
+"Nom": "WINEPEPITES",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Parempuyre",
+"Code postal": "33290",
+"url": "https://app.notion.com/p/42ab1ed9333b810bb37bdbac1125680b"
+},
+{
+"Nom": "La Cave De L'Alouette",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Pessac",
+"Code postal": "33600",
+"url": "https://app.notion.com/p/42ab1ed9333b8111852ace6a18a2d645"
+},
+{
+"Nom": "Alice Cap Ferret",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lège-Cap-Ferret",
+"Code postal": "33950",
+"url": "https://app.notion.com/p/42ab1ed9333b811188d4d817b4b73519"
+},
+{
+"Nom": "A La Vigne",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lège-Cap-Ferret",
+"Code postal": "33950",
+"url": "https://app.notion.com/p/42ab1ed9333b8112be06e423d42aaf1a"
+},
+{
+"Nom": "Le Wine Shop",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Fronsac",
+"Code postal": "33126",
+"url": "https://app.notion.com/p/42ab1ed9333b81148fdfd330e8c89813"
+},
+{
+"Nom": "Giraud Christophe Le Chai",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Canéjan",
+"Code postal": "33610",
+"url": "https://app.notion.com/p/42ab1ed9333b8118b4b5d205d3e25e00"
+},
+{
+"Nom": "Le Decanteur",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Pessac",
+"Code postal": "33600",
+"url": "https://app.notion.com/p/42ab1ed9333b81199c8ff8412d81add3"
+},
+{
+"Nom": "Kel Vin Divin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Mérignac",
+"Code postal": "33700",
+"url": "https://app.notion.com/p/42ab1ed9333b811e83d9d439b67f49ec"
+},
+{
+"Nom": "Chai Gordo",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Langon",
+"Code postal": "33210",
+"url": "https://app.notion.com/p/42ab1ed9333b81218e4fd8970108a3bc"
+},
+{
+"Nom": "Du Bonheur Dans Le Verre",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Latresne",
+"Code postal": "33360",
+"url": "https://app.notion.com/p/42ab1ed9333b8126ba29f6c620541c19"
+},
+{
+"Nom": "Au Bonheur des Papilles",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Saint Ciers Sur Gironde",
+"Code postal": "33820",
+"url": "https://app.notion.com/p/42ab1ed9333b8129963ac40d0a8fb646"
+},
+{
+"Nom": "Bouscat Bulles",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Le Bouscat",
+"Code postal": "33110",
+"url": "https://app.notion.com/p/42ab1ed9333b812c90a6fbfad861ca5c"
+},
+{
+"Nom": "Le Comptoir De Gradignan",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Gradignan",
+"Code postal": "33170",
+"url": "https://app.notion.com/p/42ab1ed9333b81319163f677203c95bf"
+},
+{
+"Nom": "Prestige Des Bulles",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Pessac",
+"Code postal": "33600",
+"url": "https://app.notion.com/p/42ab1ed9333b8134abdae95a89e042ba"
+},
+{
+"Nom": "Les Vins Ducamin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bruges",
+"Code postal": "33520",
+"url": "https://app.notion.com/p/42ab1ed9333b813e8b69dee23f4391cb"
+},
+{
+"Nom": "Wine More Time",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b813ea634c7c1fe4c8d53"
+},
+{
+"Nom": "Ô gré du vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Gaillan En Médoc",
+"Code postal": "33340",
+"url": "https://app.notion.com/p/42ab1ed9333b8145ae19f8582531bbcf"
+},
+{
+"Nom": "POURPRE",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Le Bouscat",
+"Code postal": "33110",
+"url": "https://app.notion.com/p/42ab1ed9333b8146a55fcd8144af2d69"
+},
+{
+"Nom": "Cellier Du Boenot SARL",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Pomerol",
+"Code postal": "33500",
+"url": "https://app.notion.com/p/42ab1ed9333b8149862edc5804e8ae56"
+},
+{
+"Nom": "Aux Reflets Des Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Eysines",
+"Code postal": "33320",
+"url": "https://app.notion.com/p/42ab1ed9333b814b86c7d801a8efd26c"
+},
+{
+"Nom": "Raisins & Copains",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81528b5ce9fd780c84d9"
+},
+{
+"Nom": "Cave Du Chemin Long",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Mérignac",
+"Code postal": "33700",
+"url": "https://app.notion.com/p/42ab1ed9333b8152a9f5f3bc068639e8"
+},
+{
+"Nom": "L'Amour du Vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Gradignan",
+"Code postal": "33170",
+"url": "https://app.notion.com/p/42ab1ed9333b815c9862d24f9c48fcd0"
+},
+{
+"Nom": "Moreira Laborde",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lège-Cap-Ferret",
+"Code postal": "33970",
+"url": "https://app.notion.com/p/42ab1ed9333b8163bbafe8dc050a7fe4"
+},
+{
+"Nom": "Libourne VB",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Libourne",
+"Code postal": "33500",
+"url": "https://app.notion.com/p/42ab1ed9333b81649785ef7955cc1a2b"
+},
+{
+"Nom": "Le Bercail",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lège-Cap-Ferret",
+"Code postal": "33950",
+"url": "https://app.notion.com/p/42ab1ed9333b816aaaced99e91ff6475"
+},
+{
+"Nom": "LA CAVE A XAV",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lanton",
+"Code postal": "33138",
+"url": "https://app.notion.com/p/42ab1ed9333b81749cf5ec7eb67c10dc"
+},
+{
+"Nom": "Substance",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33100",
+"url": "https://app.notion.com/p/42ab1ed9333b8174ba8cc3be7bcc379f"
+},
+{
+"Nom": "NS SELECTION",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Mérignac",
+"Code postal": "33700",
+"url": "https://app.notion.com/p/42ab1ed9333b817bba2fcadebe8eb907"
+},
+{
+"Nom": "Direct Chais",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint André De Cubzac",
+"Code postal": "33240",
+"url": "https://app.notion.com/p/42ab1ed9333b817e8291e6743f226a76"
+},
+{
+"Nom": "Cave Des Carmes",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Langon",
+"Code postal": "33210",
+"url": "https://app.notion.com/p/42ab1ed9333b81839d70f9bf88241555"
+},
+{
+"Nom": "WINE SPOT SARL",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lacanau",
+"Code postal": "33680",
+"url": "https://app.notion.com/p/42ab1ed9333b8184b047c0bc2333ab24"
+},
+{
+"Nom": "Le Wine Bar",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Margaux",
+"Code postal": "33460",
+"url": "https://app.notion.com/p/42ab1ed9333b818fa217e4ca2b4c270d"
+},
+{
+"Nom": "Marchand De Soif",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b8191b4cfdd1a9857ed5f"
+},
+{
+"Nom": "Francis Martin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Moulis En Médoc",
+"Code postal": "33480",
+"url": "https://app.notion.com/p/42ab1ed9333b81b1b829eaec45fe4e0e"
+},
+{
+"Nom": "LOLENA",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lège-Cap-Ferret",
+"Code postal": "33950",
+"url": "https://app.notion.com/p/42ab1ed9333b81b3bda8d20af9febde7"
+},
+{
+"Nom": "Daniaud Vins (La Lande-de-Fronsac)",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "La Lande De Fronsac",
+"Code postal": "33240",
+"url": "https://app.notion.com/p/42ab1ed9333b81b994dbd8485efc5daa"
+},
+{
+"Nom": "ST Emilion Boutique Winés",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b81bbb395d083558e9c38"
+},
+{
+"Nom": "Bloc Winery",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Les Artigues De Lussac",
+"Code postal": "33570",
+"url": "https://app.notion.com/p/42ab1ed9333b81c3aaf2ee40324a776d"
+},
+{
+"Nom": "Cave Chez Kiki",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lacanau",
+"Code postal": "33680",
+"url": "https://app.notion.com/p/42ab1ed9333b81c5ad5ccc4c31ae3465"
+},
+{
+"Nom": "Ma Petite Cave",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Mérignac",
+"Code postal": "33700",
+"url": "https://app.notion.com/p/42ab1ed9333b81c88c96fb571eca7572"
+},
+{
+"Nom": "Cave de Gradignan",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Gradignan",
+"Code postal": "33170",
+"url": "https://app.notion.com/p/42ab1ed9333b81caa73fef0203368757"
+},
+{
+"Nom": "Wine Corner Le Coin Du Vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81cfa554d70518090f1d"
+},
+{
+"Nom": "CODEX",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bègles",
+"Code postal": "33130",
+"url": "https://app.notion.com/p/42ab1ed9333b81cfb439e3688d0710a5"
+},
+{
+"Nom": "Châteaux Et Millésimes",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b81d18464d94acff27b92"
+},
+{
+"Nom": "Daniaud Vins (Libourne)",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Libourne",
+"Code postal": "33500",
+"url": "https://app.notion.com/p/42ab1ed9333b81d4b6b6d20481894d5f"
+},
+{
+"Nom": "CHAI CELINE",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Plassac",
+"Code postal": "33390",
+"url": "https://app.notion.com/p/42ab1ed9333b81daa1e8d91a886f57da"
+},
+{
+"Nom": "Cave De L'atlantide",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Hourtin",
+"Code postal": "33990",
+"url": "https://app.notion.com/p/42ab1ed9333b81daa35afda669812968"
+},
+{
+"Nom": "Le Vintage Ferret",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lège-Cap-Ferret",
+"Code postal": "33950",
+"url": "https://app.notion.com/p/42ab1ed9333b81dd8faad68e0d3893a8"
+},
+{
+"Nom": "Cave Trésors Des Vignes",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lesparre Médoc",
+"Code postal": "33340",
+"url": "https://app.notion.com/p/42ab1ed9333b81dda220e2dbc4911f91"
+},
+{
+"Nom": "Crus Châteaux Traditions",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bègles",
+"Code postal": "33130",
+"url": "https://app.notion.com/p/42ab1ed9333b81e1b93edc0bd1694698"
+},
+{
+"Nom": "Les Vins D'Adeline",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Le Porge",
+"Code postal": "33680",
+"url": "https://app.notion.com/p/42ab1ed9333b81e590a4e08bc5e5df30"
+},
+{
+"Nom": "L'Entrepôt",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Cissac Médoc",
+"Code postal": "33250",
+"url": "https://app.notion.com/p/42ab1ed9333b81e8aa2fef4ebe3eaddc"
+},
+{
+"Nom": "Les Fermes d'Aqui",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Sadirac",
+"Code postal": "33670",
+"url": "https://app.notion.com/p/42ab1ed9333b81ecbc1ee53521865522"
+},
+{
+"Nom": "LES RAFFISTOLES L'ANTRE VINS",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Carcans",
+"Code postal": "33121",
+"url": "https://app.notion.com/p/42ab1ed9333b81f0a9c5ce3c0c00374c"
+},
+{
+"Nom": "Les Caves René",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Pessac",
+"Code postal": "33600",
+"url": "https://app.notion.com/p/42ab1ed9333b81f7b702c3a975b263ff"
+},
+{
+"Nom": "Le Comptoir de Pessac",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Pessac",
+"Code postal": "33600",
+"url": "https://app.notion.com/p/42ab1ed9333b81f9a1d7feaceaccfad6"
+},
+{
+"Nom": "L'Echoppe Des Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Le Bouscat",
+"Code postal": "33110",
+"url": "https://app.notion.com/p/42ab1ed9333b81faa351d2093bad79f3"
+},
+{
+"Nom": "YARRA",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81fab611cf2361aa055f"
+},
+{
+"Nom": "Cave le Pied de Vigne",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lacanau",
+"Code postal": "33680",
+"url": "https://app.notion.com/p/42ab1ed9333b81fcb980dd30e8f84ab7"
+},
+{
+"Nom": "La Cave de l'Univerre",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8101b442cf5b003ce9ac"
+},
+{
+"Nom": "QUINTE & SENS",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33300",
+"url": "https://app.notion.com/p/42ab1ed9333b8104b273f21e602082f8"
+},
+{
+"Nom": "Caves Saint Genès",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8106adb6e6118a8b34a0"
+},
+{
+"Nom": "Viniflore",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Andernos Les Bains",
+"Code postal": "33510",
+"url": "https://app.notion.com/p/42ab1ed9333b8107b2ade4bd75a4625c"
+},
+{
+"Nom": "Le Cellier d'Audenge",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Audenge",
+"Code postal": "33980",
+"url": "https://app.notion.com/p/42ab1ed9333b810cabf9d64fac553769"
+},
+{
+"Nom": "Le Domaine du Vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33800",
+"url": "https://app.notion.com/p/42ab1ed9333b810eaf18e821fb51c046"
+},
+{
+"Nom": "Autres Chateaux",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8111b7bcccedf2b5f18b"
+},
+{
+"Nom": "Quvee",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33100",
+"url": "https://app.notion.com/p/42ab1ed9333b811a9b05ffeb8e8481e0"
+},
+{
+"Nom": "Badie",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b811c9151cdc2765bf69c"
+},
+{
+"Nom": "Julo",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b811c9b6cc25e759072b0"
+},
+{
+"Nom": "Cave de la Gironde",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8121b3d6fd50dabfc023"
+},
+{
+"Nom": "CRUSH",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b812594dae0de5c035f8a"
+},
+{
+"Nom": "Oscar",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Arcachon",
+"Code postal": "33120",
+"url": "https://app.notion.com/p/42ab1ed9333b8125bb65d94e3cd875d8"
+},
+{
+"Nom": "LE CYCLE DU VIN",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8134b5a6f868673cbdb0"
+},
+{
+"Nom": "La Cave de Monsieur Seurin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81428126f5238fc73722"
+},
+{
+"Nom": "Les Canailles du Midi",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33300",
+"url": "https://app.notion.com/p/42ab1ed9333b814597e8f237182e37a5"
+},
+{
+"Nom": "Chai Olivier",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Belin Béliet",
+"Code postal": "33830",
+"url": "https://app.notion.com/p/42ab1ed9333b814e89cbc97e4e08ed30"
+},
+{
+"Nom": "Muzo",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8151a32eced8ca2d5499"
+},
+{
+"Nom": "La Vinothèque de Bordeaux",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b815a918be91ec7ae81c6"
+},
+{
+"Nom": "Bodega Bodega",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b815ea3f6cb3c1ce77c71"
+},
+{
+"Nom": "Aux Quatre Coins du Vin",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b815f8aa7ef1dd912c91c"
+},
+{
+"Nom": "LA BELLE CAVE LA BELLE CAVE",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8163a347c53587486338"
+},
+{
+"Nom": "La Cave D'Antoine",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33800",
+"url": "https://app.notion.com/p/42ab1ed9333b8167bcf7e6ffa0c58e9d"
+},
+{
+"Nom": "Cave Demeter",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Vieux Boucau Les Bains",
+"Code postal": "40480",
+"url": "https://app.notion.com/p/42ab1ed9333b816b96ddc58c10dfc6b4"
+},
+{
+"Nom": "Pierre Raoux",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b816bb7c7d361010287ab"
+},
+{
+"Nom": "Champagne la Bulle du bassin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Arcachon",
+"Code postal": "33120",
+"url": "https://app.notion.com/p/42ab1ed9333b816ebfc9c6c1aad4dfab"
+},
+{
+"Nom": "Cave Vin et Houblon",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Blanquefort",
+"Code postal": "33290",
+"url": "https://app.notion.com/p/42ab1ed9333b81719261d6282876fabf"
+},
+{
+"Nom": "Maison Aurian",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b817199e0e226f928b690"
+},
+{
+"Nom": "La Petite Cave",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Blaye",
+"Code postal": "33390",
+"url": "https://app.notion.com/p/42ab1ed9333b8179a707ecfaf2252cae"
+},
+{
+"Nom": "Le Pied A Terre",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8184a481e35bdb39f9ad"
+},
+{
+"Nom": "CAVE DE LA ROUSSELLE",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8186afe4f27344e4e5c8"
+},
+{
+"Nom": "L'Amour du vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Arcachon",
+"Code postal": "33120",
+"url": "https://app.notion.com/p/42ab1ed9333b818a85a4d175078e8b49"
+},
+{
+"Nom": "LA C.U.V",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33800",
+"url": "https://app.notion.com/p/42ab1ed9333b818dba3ddb910e1b4348"
+},
+{
+"Nom": "La Maison Gabin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81ad8dedc9beb5f96653"
+},
+{
+"Nom": "Millésima",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33800",
+"url": "https://app.notion.com/p/42ab1ed9333b81ada230d98a85ea3537"
+},
+{
+"Nom": "Bordeaux Bulles",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81adb36cffe12808c524"
+},
+{
+"Nom": "O’Chai Arcachonnais",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Arcachon",
+"Code postal": "33120",
+"url": "https://app.notion.com/p/42ab1ed9333b81b69784dcb861cbdbc4"
+},
+{
+"Nom": "La Cave D Antoine",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Begles",
+"Code postal": "33130",
+"url": "https://app.notion.com/p/42ab1ed9333b81b99a1bf06af4fc5da3"
+},
+{
+"Nom": "DOCK DU VIN",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Artigues Près Bordeaux",
+"Code postal": "33370",
+"url": "https://app.notion.com/p/42ab1ed9333b81c08389cc70c753b9b0"
+},
+{
+"Nom": "Max Bordeaux",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81c7826ddbb11ca639e6"
+},
+{
+"Nom": "Vins Et Terroirs",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Arcachon",
+"Code postal": "33120",
+"url": "https://app.notion.com/p/42ab1ed9333b81c8b539d7b82b7341aa"
+},
+{
+"Nom": "L'Intendant",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81cc8de5f74ca8fd8fc6"
+},
+{
+"Nom": "La Bouteille à la Plage",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Arès",
+"Code postal": "33740",
+"url": "https://app.notion.com/p/42ab1ed9333b81ce9be0f856eb87cf8f"
+},
+{
+"Nom": "FERAL THINGS SAS",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81e2869ec1908c203a11"
+},
+{
+"Nom": "La Winery",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Arsac",
+"Code postal": "33460",
+"url": "https://app.notion.com/p/42ab1ed9333b81e5ace1c816b51ea20f"
+},
+{
+"Nom": "Au Gré Des Vins La bouteille à la plage",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Andernos Les Bains",
+"Code postal": "33510",
+"url": "https://app.notion.com/p/42ab1ed9333b81f1a3c6f3b6aa82d8e4"
+},
+{
+"Nom": "La Cave Des Darons",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Arcachon",
+"Code postal": "33120",
+"url": "https://app.notion.com/p/42ab1ed9333b81f6bdebced48dd042eb"
+},
+{
+"Nom": "Le Sobre Chartrons",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81f9834aff149da95d18"
+},
+{
+"Nom": "La Cave du Château",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81fd828ad5ac6558ab9d"
+},
+{
+"Nom": "La Cave Autrement",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Ayguemorte Les Graves",
+"Code postal": "33640",
+"url": "https://app.notion.com/p/42ab1ed9333b81fdbe0de21e5f4e952f"
+},
+{
+"Nom": "Wine Shop",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b8103a1b0c420f573419e"
+},
+{
+"Nom": "Dolia Cave",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bidart",
+"Code postal": "64210",
+"url": "https://app.notion.com/p/42ab1ed9333b810aac25df247549958a"
+},
+{
+"Nom": "La Cave",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bidart",
+"Code postal": "64210",
+"url": "https://app.notion.com/p/42ab1ed9333b810ca13ae6309e7163df"
+},
+{
+"Nom": "ENOTHECA",
+"Statut": "À contacter",
+"Type": "Épicerie fine",
+"Ville": "Saint Vincent De Tyrosse",
+"Code postal": "40230",
+"url": "https://app.notion.com/p/42ab1ed9333b810f9f27d89a0ab241be"
+},
+{
+"Nom": "Maison Junca 1975 Caviste Indépendant",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Denguin",
+"Code postal": "64230",
+"url": "https://app.notion.com/p/42ab1ed9333b811093affeabef4c539d"
+},
+{
+"Nom": "Cave Thou",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b81159c38d2048a7097e7"
+},
+{
+"Nom": "Opéra Vinalis",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b81209914feda9349f622"
+},
+{
+"Nom": "La Cave Vivante Anciennement Chai Ludo",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Cambo Les Bains",
+"Code postal": "64250",
+"url": "https://app.notion.com/p/42ab1ed9333b8128a93bf25b10d9a282"
+},
+{
+"Nom": "La Cave des Baïnes",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Labenne",
+"Code postal": "40530",
+"url": "https://app.notion.com/p/42ab1ed9333b8129b541f5592ab757fd"
+},
+{
+"Nom": "La Cave du Marché",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Soorts-Hossegor",
+"Code postal": "40150",
+"url": "https://app.notion.com/p/42ab1ed9333b812bb9cee27b0514cf00"
+},
+{
+"Nom": "Les Vins de la Forêt",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Soorts-Hossegor",
+"Code postal": "40150",
+"url": "https://app.notion.com/p/42ab1ed9333b812c8f64f76bec92fe87"
+},
+{
+"Nom": "Henri Duprat",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Paul Lès Dax",
+"Code postal": "40990",
+"url": "https://app.notion.com/p/42ab1ed9333b812d8f5af673146e5d6a"
+},
+{
+"Nom": "Velours",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Mont De Marsan",
+"Code postal": "40000",
+"url": "https://app.notion.com/p/42ab1ed9333b8131a9dff2d3cb3c1431"
+},
+{
+"Nom": "Cave & Vous",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Pierre Du Mont",
+"Code postal": "40280",
+"url": "https://app.notion.com/p/42ab1ed9333b813495adc0b0a76408f3"
+},
+{
+"Nom": "Ardonéo SARL",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Pierre Du Mont",
+"Code postal": "40280",
+"url": "https://app.notion.com/p/42ab1ed9333b8135a5c8d8a9fcf229a4"
+},
+{
+"Nom": "ANNA WINE HOUSE",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Soorts-Hossegor",
+"Code postal": "40150",
+"url": "https://app.notion.com/p/42ab1ed9333b813eac2efdbe66c81289"
+},
+{
+"Nom": "Caves Bacqué",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b8148ab9cd9e4346a750c"
+},
+{
+"Nom": "Cave Dourthe",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Paul Lès Dax",
+"Code postal": "40990",
+"url": "https://app.notion.com/p/42ab1ed9333b814d914dccf2a92a9688"
+},
+{
+"Nom": "Bizipoz",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Jean De Luz",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b8156834ff746b0ab1623"
+},
+{
+"Nom": "La Cave De Febus",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Monein",
+"Code postal": "64360",
+"url": "https://app.notion.com/p/42ab1ed9333b81589464e10b198694a3"
+},
+{
+"Nom": "BIHOTZA",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Ustaritz",
+"Code postal": "64480",
+"url": "https://app.notion.com/p/42ab1ed9333b8159b130d7f82c3f71f9"
+},
+{
+"Nom": "Cave Saint-Jean d'Août",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Mont De Marsan",
+"Code postal": "40000",
+"url": "https://app.notion.com/p/42ab1ed9333b81699d24ca0414fbe21e"
+},
+{
+"Nom": "Cave Le Tire-Bouchon SARL",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Oloron Sainte Marie",
+"Code postal": "64400",
+"url": "https://app.notion.com/p/42ab1ed9333b816aaf49d9412704519e"
+},
+{
+"Nom": "Oeno Bar",
+"Statut": "À contacter",
+"Type": "Bar à vins",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b816abc5dfe59a869840b"
+},
+{
+"Nom": "Cave Duvignac",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Biscarrosse",
+"Code postal": "40600",
+"url": "https://app.notion.com/p/42ab1ed9333b816fa1b2fb046faf52eb"
+},
+{
+"Nom": "Alain Bergerou",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lee",
+"Code postal": "64320",
+"url": "https://app.notion.com/p/42ab1ed9333b8174b98fce719794d26d"
+},
+{
+"Nom": "Au Chai De Bidart",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bidart",
+"Code postal": "64210",
+"url": "https://app.notion.com/p/42ab1ed9333b8177aa2ffb649fe8afe7"
+},
+{
+"Nom": "MAISON PASTOR",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Nousty",
+"Code postal": "64420",
+"url": "https://app.notion.com/p/42ab1ed9333b818caac8d99ece37360d"
+},
+{
+"Nom": "La Tour Des Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Urrugne",
+"Code postal": "64122",
+"url": "https://app.notion.com/p/42ab1ed9333b818fa3b9c1d192dda4e3"
+},
+{
+"Nom": "TXIN TXIN LA CAVE DES HALLES",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b8190a58bd76325fc3e21"
+},
+{
+"Nom": "Cave D'Iluro",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Oloron Sainte Marie",
+"Code postal": "64400",
+"url": "https://app.notion.com/p/42ab1ed9333b8192b73de86f5e18a7e6"
+},
+{
+"Nom": "JUNCA VINS FINS ET CHAMPAGNES",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Sault De Navailles",
+"Code postal": "64300",
+"url": "https://app.notion.com/p/42ab1ed9333b8199a34fff964e1d496f"
+},
+{
+"Nom": "AIHENA",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Jean Pied De Port",
+"Code postal": "64220",
+"url": "https://app.notion.com/p/42ab1ed9333b819ca7dfc903771507c3"
+},
+{
+"Nom": "IPAR HAIZEA",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Cambo Les Bains",
+"Code postal": "64250",
+"url": "https://app.notion.com/p/42ab1ed9333b81a3b257dd28b9d07859"
+},
+{
+"Nom": "La Commanderie Maison Du Vin De Jurancon Sarl",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Lacommande",
+"Code postal": "64360",
+"url": "https://app.notion.com/p/42ab1ed9333b81a4a549f13d885bbacd"
+},
+{
+"Nom": "PAPELEBE",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Orthez",
+"Code postal": "64300",
+"url": "https://app.notion.com/p/42ab1ed9333b81a58270cb28e36e0020"
+},
+{
+"Nom": "La Cordee",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b81a783fed3c3ab0414dc"
+},
+{
+"Nom": "Pinard Circus",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Biscarrosse",
+"Code postal": "40600",
+"url": "https://app.notion.com/p/42ab1ed9333b81a7bae4c66658e5175f"
+},
+{
+"Nom": "La Cave En Gascogne",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Soustons",
+"Code postal": "40140",
+"url": "https://app.notion.com/p/42ab1ed9333b81ac94aeccc18e0daa3e"
+},
+{
+"Nom": "LES 4S",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Linxe",
+"Code postal": "40260",
+"url": "https://app.notion.com/p/42ab1ed9333b81b8a92cd85e6ed098ba"
+},
+{
+"Nom": "Le chai d'Hossegor",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Soorts-Hossegor",
+"Code postal": "40150",
+"url": "https://app.notion.com/p/42ab1ed9333b81b9b6d5e32a6116220c"
+},
+{
+"Nom": "Cave Du Palais",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b81c0b317f903abadf969"
+},
+{
+"Nom": "Béhovino",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Urrugne",
+"Code postal": "64122",
+"url": "https://app.notion.com/p/42ab1ed9333b81c3bc03f32190300f2a"
+},
+{
+"Nom": "LE GRENIER",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Morlaàs",
+"Code postal": "64160",
+"url": "https://app.notion.com/p/42ab1ed9333b81c8a6fecf3d4d811574"
+},
+{
+"Nom": "Plaisirs Du Vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Saint Jean De Luz",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b81d081c7f70e666359a9"
+},
+{
+"Nom": "La Cave de Max",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b81d0a3f2e2a89fe5705b"
+},
+{
+"Nom": "La Cave de Pierre",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Soustons",
+"Code postal": "40140",
+"url": "https://app.notion.com/p/42ab1ed9333b81e2a4a2c6cbe0d4642f"
+},
+{
+"Nom": "La Cave D'Angèle",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Orthez",
+"Code postal": "64300",
+"url": "https://app.notion.com/p/42ab1ed9333b81e898d2fe5af8fe0072"
+},
+{
+"Nom": "Table et Chateaux",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b81ea9645dfb62213736f"
+},
+{
+"Nom": "VERITAS IN VINO",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Biaudos",
+"Code postal": "40390",
+"url": "https://app.notion.com/p/42ab1ed9333b81f79357c79d0ceee5af"
+},
+{
+"Nom": "Le Bellevue",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Lacroix-Falgarde",
+"Code postal": "31120",
+"url": "https://app.notion.com/p/42ab1ed9333b8109a5e7cea1cad07e8c"
+},
+{
+"Nom": "L'alouette",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b811089b2ef1c4a6ea962"
+},
+{
+"Nom": "Au Chez De Jerome",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b8118aca0cf1ab8dd3be6"
+},
+{
+"Nom": "Edariak La Cave",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b811b80dae8236f8af675"
+},
+{
+"Nom": "Le Clan Hannibal",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b811c9af8d9cc5425f86f"
+},
+{
+"Nom": "Maison Castet",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Martres-Tolosane",
+"Code postal": "31220",
+"url": "https://app.notion.com/p/42ab1ed9333b811ca72eeee461adcc2d"
+},
+{
+"Nom": "La Cave D'Hotes",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Anglet",
+"Code postal": "64600",
+"url": "https://app.notion.com/p/42ab1ed9333b811cb368d0e18edc8654"
+},
+{
+"Nom": "En cave et débouche",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b8123beaeda804bc2dcae"
+},
+{
+"Nom": "La Table d'Auzeville",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Auzeville-Tolosane",
+"Code postal": "31320",
+"url": "https://app.notion.com/p/42ab1ed9333b8125880fcc875ff3bb3c"
+},
+{
+"Nom": "L'Hibiscus by Jérémy Lasserre",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Sauveterre-de-Comminges",
+"Code postal": "31510",
+"url": "https://app.notion.com/p/42ab1ed9333b812588b8f45f11a7ba2b"
+},
+{
+"Nom": "L'Hippi'curien",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b8126bf9cd07407e55592"
+},
+{
+"Nom": "Llum",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b8129b4efc74a513cb45d"
+},
+{
+"Nom": "Ô Saveurs",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Rouffiac-Tolosan",
+"Code postal": "31180",
+"url": "https://app.notion.com/p/42ab1ed9333b8143a6a1e5939c9abbec"
+},
+{
+"Nom": "Ciel à Table",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Cugnaux",
+"Code postal": "31270",
+"url": "https://app.notion.com/p/42ab1ed9333b814697cfc2cde84a08ec"
+},
+{
+"Nom": "La Cave De Mon Pere",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b814794bdd9a1670879a5"
+},
+{
+"Nom": "Mantesino",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b8147ad0cf362f34108c2"
+},
+{
+"Nom": "Le Servant",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b814eaa3ce11a80051162"
+},
+{
+"Nom": "L'art dit Vin",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b814fbdafdc9b66390d27"
+},
+{
+"Nom": "Genty Magre",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b8158a4b8df043647eab2"
+},
+{
+"Nom": "La Palette Des Vins",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Anglet",
+"Code postal": "64600",
+"url": "https://app.notion.com/p/42ab1ed9333b815e8221da4261cf4ec2"
+},
+{
+"Nom": "La Table des Merville",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Castanet-Tolosan",
+"Code postal": "31320",
+"url": "https://app.notion.com/p/42ab1ed9333b8163b8a0eddb781d0110"
+},
+{
+"Nom": "La Bonne Cave",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Anglet",
+"Code postal": "64600",
+"url": "https://app.notion.com/p/42ab1ed9333b8164b7f1c8e7490d06e9"
+},
+{
+"Nom": "Le Parisien",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b8166b1bed0c058593f76"
+},
+{
+"Nom": "Botila Baiona",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b816aa180ed2bdc514b4c"
+},
+{
+"Nom": "Les Domaines Qui Montent",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b816d8583d728650bb022"
+},
+{
+"Nom": "Hito",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b816f82a4dff754bf9f0f"
+},
+{
+"Nom": "Les Volets Rouges",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81739a7ad6776ca943e8"
+},
+{
+"Nom": "Les Têtes d'Ail",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b8176bfe6f0f425d7ed4a"
+},
+{
+"Nom": "Le Sang Des Vignes",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b817ebf3bef4619d1c70a"
+},
+{
+"Nom": "Le Gentiane",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pinsaguel",
+"Code postal": "31120",
+"url": "https://app.notion.com/p/42ab1ed9333b8186b89fe9767ac1c80c"
+},
+{
+"Nom": "Cécile",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81888cb2f65f6f237f58"
+},
+{
+"Nom": "Émile",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b818f8786d69243762e12"
+},
+{
+"Nom": "Auberge du Poids Public",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Félix-Lauragais",
+"Code postal": "31540",
+"url": "https://app.notion.com/p/42ab1ed9333b8197929bd8a5de229543"
+},
+{
+"Nom": "L'Instant...",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Montrabé",
+"Code postal": "31850",
+"url": "https://app.notion.com/p/42ab1ed9333b819db1e4dc5a0c158e88"
+},
+{
+"Nom": "La Table de Laurent",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Ramonville-Saint-Agne",
+"Code postal": "31520",
+"url": "https://app.notion.com/p/42ab1ed9333b81a18f54f2ad3a1d016e"
+},
+{
+"Nom": "Mas de Dardagna",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81a2b05ececcc9998a17"
+},
+{
+"Nom": "L'Un Trouvable Caviste Biarritz",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b81a3a228f42c99ff16bb"
+},
+{
+"Nom": "Les Planeurs",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81ab9095f01b1db72816"
+},
+{
+"Nom": "Les Vins De Vincent",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b81b3921dc841126fea0c"
+},
+{
+"Nom": "Tokikoa",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Anglet",
+"Code postal": "64600",
+"url": "https://app.notion.com/p/42ab1ed9333b81b5b688d8e7b51a16c3"
+},
+{
+"Nom": "Le Chai De L'adour",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Anglet",
+"Code postal": "64600",
+"url": "https://app.notion.com/p/42ab1ed9333b81bbae2dfedb4a64bb2e"
+},
+{
+"Nom": "Hortùs",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81bea855f7f460e54891"
+},
+{
+"Nom": "Cave des Pyrénées",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b81cdb2b8cd0899731f30"
+},
+{
+"Nom": "Ivette",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Anglet",
+"Code postal": "64600",
+"url": "https://app.notion.com/p/42ab1ed9333b81e19668fb6242e80427"
+},
+{
+"Nom": "Chez Loustic",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81e19896dcdaecec66fb"
+},
+{
+"Nom": "Le Cénacle",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81ec8701f6b51ff33dd3"
+},
+{
+"Nom": "Marie-Hélène Latapie",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Arudy",
+"Code postal": "64260",
+"url": "https://app.notion.com/p/42ab1ed9333b81f49262cb239a762183"
+},
+{
+"Nom": "Bistrot August",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81f4a075d2e3408627fe"
+},
+{
+"Nom": "L'Artnoa",
+"Statut": "À contacter",
+"Type": "Caviste",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b81f9b40de0f0bfc2241b"
+},
+{
+"Nom": "Solides",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81ffbaa2f869da2268d6"
+},
+{
+"Nom": "Mr Guss",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Nérac",
+"Code postal": "47600",
+"url": "https://app.notion.com/p/42ab1ed9333b8103a973c1c2ff957b42"
+},
+{
+"Nom": "La Vieille Auberge",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Casteljaloux",
+"Code postal": "47700",
+"url": "https://app.notion.com/p/42ab1ed9333b810da09aead47ea5e74b"
+},
+{
+"Nom": "Mélange",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saussignac",
+"Code postal": "24240",
+"url": "https://app.notion.com/p/42ab1ed9333b81119af5cf105f04fb3d"
+},
+{
+"Nom": "Une Table à Deux",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81139c4fdb361f1988fe"
+},
+{
+"Nom": "L'Air de Famille",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b811694ccf2a066ac96b6"
+},
+{
+"Nom": "Charbonnel",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Brantôme en Périgord",
+"Code postal": "24310",
+"url": "https://app.notion.com/p/42ab1ed9333b811895b9cd8b593df12d"
+},
+{
+"Nom": "Bistrot de la Place",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Trémolat",
+"Code postal": "24510",
+"url": "https://app.notion.com/p/42ab1ed9333b8132af3afe6ff1e97d34"
+},
+{
+"Nom": "Bandiat",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Abjat-sur-Bandiat",
+"Code postal": "24300",
+"url": "https://app.notion.com/p/42ab1ed9333b8135ad46c5630be48ac9"
+},
+{
+"Nom": "Café Louise",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Périgueux",
+"Code postal": "24000",
+"url": "https://app.notion.com/p/42ab1ed9333b8137bd86ea01fefadb46"
+},
+{
+"Nom": "[ro.bo](http://ro.bo)",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Montignac-Lascaux",
+"Code postal": "24290",
+"url": "https://app.notion.com/p/42ab1ed9333b813a8698c0d5c6936ef4"
+},
+{
+"Nom": "Ô Moulin",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Carsac-Aillac",
+"Code postal": "24200",
+"url": "https://app.notion.com/p/42ab1ed9333b814492c2f58661680f35"
+},
+{
+"Nom": "La Table de Monrecour",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Vincent-de-Cosse",
+"Code postal": "24220",
+"url": "https://app.notion.com/p/42ab1ed9333b81468bbdf70a57819ed5"
+},
+{
+"Nom": "Chez Pierrette",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Meilhan-sur-Garonne",
+"Code postal": "47180",
+"url": "https://app.notion.com/p/42ab1ed9333b81478ed9d4e6cfa9e9dd"
+},
+{
+"Nom": "La Table de Jean-Paul Tossens - Monastère de Saint-Mont",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Mont",
+"Code postal": "32400",
+"url": "https://app.notion.com/p/42ab1ed9333b814ca652cb16412b1388"
+},
+{
+"Nom": "La Table de Michel Dussau",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Agen",
+"Code postal": "47000",
+"url": "https://app.notion.com/p/42ab1ed9333b8150a391da54d73c301c"
+},
+{
+"Nom": "L'Atelier",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Issigeac",
+"Code postal": "24560",
+"url": "https://app.notion.com/p/42ab1ed9333b81579712ec3ac0a249ff"
+},
+{
+"Nom": "O'Plaisir des Sens",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Roque-Gageac",
+"Code postal": "24250",
+"url": "https://app.notion.com/p/42ab1ed9333b816089f4f075a5889be9"
+},
+{
+"Nom": "Le Rouergat",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Castelculier",
+"Code postal": "47240",
+"url": "https://app.notion.com/p/42ab1ed9333b8160a535deb1d65f8b75"
+},
+{
+"Nom": "La Grande Salle",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Auch",
+"Code postal": "32000",
+"url": "https://app.notion.com/p/42ab1ed9333b8164a58de39e1bfaeee1"
+},
+{
+"Nom": "La Table du Coly - Manoir d'Hautegente",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Coly-Saint-Amand",
+"Code postal": "24120",
+"url": "https://app.notion.com/p/42ab1ed9333b8165bbbedb613e5ef46f"
+},
+{
+"Nom": "Le Bistro des Glycines",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Les Eyzies",
+"Code postal": "24260",
+"url": "https://app.notion.com/p/42ab1ed9333b8167b37dd5ed17131a46"
+},
+{
+"Nom": "Citrus",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Condom",
+"Code postal": "32100",
+"url": "https://app.notion.com/p/42ab1ed9333b816e8cf7ce4e4a7e2b17"
+},
+{
+"Nom": "Racinette",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Lectoure",
+"Code postal": "32700",
+"url": "https://app.notion.com/p/42ab1ed9333b81738eb2e9a4ee3e8e94"
+},
+{
+"Nom": "L'Épicurien",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Périgueux",
+"Code postal": "24000",
+"url": "https://app.notion.com/p/42ab1ed9333b817c8406c0e2b8ab2db3"
+},
+{
+"Nom": "Auberge de l'Espérance",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Le Buisson-de-Cadouin",
+"Code postal": "24480",
+"url": "https://app.notion.com/p/42ab1ed9333b817eb41bd0ba7a542c80"
+},
+{
+"Nom": "Le Moulin de L'Imaginaire",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Terrasson-Lavilledieu",
+"Code postal": "24120",
+"url": "https://app.notion.com/p/42ab1ed9333b8188986aec45c1acd620"
+},
+{
+"Nom": "L'Herboriste",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Castelmoron-sur-Lot",
+"Code postal": "47260",
+"url": "https://app.notion.com/p/42ab1ed9333b8190acbbeefc1a1f092a"
+},
+{
+"Nom": "Boat aux Saveurs - La Table d'Annabelle",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Marmande",
+"Code postal": "47200",
+"url": "https://app.notion.com/p/42ab1ed9333b8197be73d94d00f4bd9b"
+},
+{
+"Nom": "La Table du Centenaire",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Les Eyzies",
+"Code postal": "24260",
+"url": "https://app.notion.com/p/42ab1ed9333b81a0854cfb6c680ccda4"
+},
+{
+"Nom": "Le Boïdicou",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Thonac",
+"Code postal": "24290",
+"url": "https://app.notion.com/p/42ab1ed9333b81a59146cb2f1f26e0ce"
+},
+{
+"Nom": "La Taula",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Périgueux",
+"Code postal": "24000",
+"url": "https://app.notion.com/p/42ab1ed9333b81a6896af10741ea41f0"
+},
+{
+"Nom": "Maison K",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Agen",
+"Code postal": "47000",
+"url": "https://app.notion.com/p/42ab1ed9333b81a8b228e8acdd32f259"
+},
+{
+"Nom": "Cartouches",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81afbc64e47c4d1fe69d"
+},
+{
+"Nom": "Richard Lequet",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Boulazac Isle Manoire",
+"Code postal": "24750",
+"url": "https://app.notion.com/p/42ab1ed9333b81b2ab56d4e8761f8469"
+},
+{
+"Nom": "Maison Wessman par Thierry Marx",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Conne-de-Labarde",
+"Code postal": "24560",
+"url": "https://app.notion.com/p/42ab1ed9333b81be851fce78e94ee1e1"
+},
+{
+"Nom": "L'Échappée Belle",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "L'Isle-Jourdain",
+"Code postal": "32600",
+"url": "https://app.notion.com/p/42ab1ed9333b81c48a25cacace80f69d"
+},
+{
+"Nom": "Domaine de Baulieu",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Auch",
+"Code postal": "32000",
+"url": "https://app.notion.com/p/42ab1ed9333b81c7a104e2f21d0013cb"
+},
+{
+"Nom": "L'Imparfait",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bergerac",
+"Code postal": "24100",
+"url": "https://app.notion.com/p/42ab1ed9333b81cc929cfed9b7b9dc16"
+},
+{
+"Nom": "Clément Artisan Cuisinier",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pujols",
+"Code postal": "47300",
+"url": "https://app.notion.com/p/42ab1ed9333b81d19adbca2ba3d2dbed"
+},
+{
+"Nom": "La Brucelière",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Issigeac",
+"Code postal": "24560",
+"url": "https://app.notion.com/p/42ab1ed9333b81d3a7c2e86eceb107ac"
+},
+{
+"Nom": "Hercule Poireau",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Périgueux",
+"Code postal": "24000",
+"url": "https://app.notion.com/p/42ab1ed9333b81d8b6b7eadc73976f59"
+},
+{
+"Nom": "Le M - Domaine de Rochebois",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Vitrac",
+"Code postal": "24200",
+"url": "https://app.notion.com/p/42ab1ed9333b81dd9997ff4681f40bc7"
+},
+{
+"Nom": "La Table de l'Europe",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Villeréal",
+"Code postal": "47210",
+"url": "https://app.notion.com/p/42ab1ed9333b81e099f5f7b82fb7f2c7"
+},
+{
+"Nom": "Les Singuliers",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Astier",
+"Code postal": "24110",
+"url": "https://app.notion.com/p/42ab1ed9333b81e8856fc2ac668f6a3a"
+},
+{
+"Nom": "Oxalis",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Périgueux",
+"Code postal": "24000",
+"url": "https://app.notion.com/p/42ab1ed9333b81f182e3fa5000870548"
+},
+{
+"Nom": "La Belle Étoile",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Roque-Gageac",
+"Code postal": "24250",
+"url": "https://app.notion.com/p/42ab1ed9333b81f5b181c24452b0cda6"
+},
+{
+"Nom": "La Table du Marché",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bergerac",
+"Code postal": "24100",
+"url": "https://app.notion.com/p/42ab1ed9333b81f5bbc8f2f897816515"
+},
+{
+"Nom": "Le Florida",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Castéra-Verduzan",
+"Code postal": "32410",
+"url": "https://app.notion.com/p/42ab1ed9333b81f78d16dd51977dd7fe"
+},
+{
+"Nom": "L'Équilibre",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Balma",
+"Code postal": "31130",
+"url": "https://app.notion.com/p/42ab1ed9333b81fa9a47cb4b4426896f"
+},
+{
+"Nom": "Le Pétrocore",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Périgueux",
+"Code postal": "24000",
+"url": "https://app.notion.com/p/42ab1ed9333b81fcbfc3c15aba34804a"
+},
+{
+"Nom": "L'Auberge du Bassin",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Lège-Cap-Ferret",
+"Code postal": "33950",
+"url": "https://app.notion.com/p/42ab1ed9333b810ea101ef6702575ed4"
+},
+{
+"Nom": "L'Huitrier Pie",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b810f8223f908c5ac5dbb"
+},
+{
+"Nom": "Château Grand Barrail",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b8112aa50e3251d04f922"
+},
+{
+"Nom": "La Table du Lavoir - Les Sources de Caudalie",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Martillac",
+"Code postal": "33650",
+"url": "https://app.notion.com/p/42ab1ed9333b81149192d090ae8733de"
+},
+{
+"Nom": "Au Marquis de Terme",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Margaux",
+"Code postal": "33460",
+"url": "https://app.notion.com/p/42ab1ed9333b8116ab94c3fc75796cac"
+},
+{
+"Nom": "Les Flots",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b8117a46bd446b5a82f3c"
+},
+{
+"Nom": "L'IØDE",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saintes",
+"Code postal": "17100",
+"url": "https://app.notion.com/p/42ab1ed9333b811b8d66e1e8625df44f"
+},
+{
+"Nom": "La Quincaillerie",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Montendre",
+"Code postal": "17130",
+"url": "https://app.notion.com/p/42ab1ed9333b811faa19ec45284031b2"
+},
+{
+"Nom": "Les Flots",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Châtelaillon-Plage",
+"Code postal": "17340",
+"url": "https://app.notion.com/p/42ab1ed9333b8121aa33c50105c03d26"
+},
+{
+"Nom": "La Yole de Chris",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b813188becfdf434cb987"
+},
+{
+"Nom": "La Table du Relais du Bois Saint-Georges",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saintes",
+"Code postal": "17100",
+"url": "https://app.notion.com/p/42ab1ed9333b81329a46f0e32fccdd32"
+},
+{
+"Nom": "La Maison d'Estournel",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Estèphe",
+"Code postal": "33180",
+"url": "https://app.notion.com/p/42ab1ed9333b81389f02e9e5c7bbd836"
+},
+{
+"Nom": "Le Silène - Auberge de Cercoux",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Cercoux",
+"Code postal": "17270",
+"url": "https://app.notion.com/p/42ab1ed9333b81458adad3a385d93d24"
+},
+{
+"Nom": "La Pierrevue",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Rogatien",
+"Code postal": "17220",
+"url": "https://app.notion.com/p/42ab1ed9333b8153a96dd4a00b9af81d"
+},
+{
+"Nom": "La Table du Grand Large",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Dolus-d'Oléron",
+"Code postal": "17550",
+"url": "https://app.notion.com/p/42ab1ed9333b8155821bf77129411b98"
+},
+{
+"Nom": "Le Dallaison",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saintes",
+"Code postal": "17100",
+"url": "https://app.notion.com/p/42ab1ed9333b81609668d6a935352d5c"
+},
+{
+"Nom": "Felicità Trattoria",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Vayres",
+"Code postal": "33870",
+"url": "https://app.notion.com/p/42ab1ed9333b81689468d34055adf0d1"
+},
+{
+"Nom": "Le Sens 7367",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Vaux-sur-Mer",
+"Code postal": "17640",
+"url": "https://app.notion.com/p/42ab1ed9333b8169b401ccad2fdcc2f4"
+},
+{
+"Nom": "Le Relais des Salines",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Le Grand-Village-Plage",
+"Code postal": "17370",
+"url": "https://app.notion.com/p/42ab1ed9333b816d8553c4814197166f"
+},
+{
+"Nom": "Nouche",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b816e8356c0386c1d5416"
+},
+{
+"Nom": "L'Instant Z",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Le Thou",
+"Code postal": "17290",
+"url": "https://app.notion.com/p/42ab1ed9333b816faed8f94c494a2705"
+},
+{
+"Nom": "MARAH",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b816fb282c5621147c087"
+},
+{
+"Nom": "Chai nous comme Chai vous",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Flotte",
+"Code postal": "17630",
+"url": "https://app.notion.com/p/42ab1ed9333b81719472c523edd8a306"
+},
+{
+"Nom": "Le Parvis",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saintes",
+"Code postal": "17100",
+"url": "https://app.notion.com/p/42ab1ed9333b817d8a14f09c84d89b43"
+},
+{
+"Nom": "Manger & Dormir sur la Plage",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Marennes",
+"Code postal": "17320",
+"url": "https://app.notion.com/p/42ab1ed9333b817d9568ed476867a23d"
+},
+{
+"Nom": "Sillage",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Pierre-d'Oléron",
+"Code postal": "17310",
+"url": "https://app.notion.com/p/42ab1ed9333b8182b298f180016ad916"
+},
+{
+"Nom": "La Table de L'Oléa",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Teste-de-Buch",
+"Code postal": "33115",
+"url": "https://app.notion.com/p/42ab1ed9333b819386c3e4918d77e09b"
+},
+{
+"Nom": "Métive",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Georges-d'Oléron",
+"Code postal": "17190",
+"url": "https://app.notion.com/p/42ab1ed9333b81989ea3f5715a285910"
+},
+{
+"Nom": "Le Coude à Coude",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Jarnac-Champagne",
+"Code postal": "17520",
+"url": "https://app.notion.com/p/42ab1ed9333b81a1ac1cc2d368f816da"
+},
+{
+"Nom": "Saveurs de l'Abbaye",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saintes",
+"Code postal": "17100",
+"url": "https://app.notion.com/p/42ab1ed9333b81aa96a4cb8589ec163f"
+},
+{
+"Nom": "Nomade",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Labarde",
+"Code postal": "33460",
+"url": "https://app.notion.com/p/42ab1ed9333b81b181d0ef5402263a64"
+},
+{
+"Nom": "Maison Pavlov",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Le Bouscat",
+"Code postal": "33110",
+"url": "https://app.notion.com/p/42ab1ed9333b81b3900ae4942e2f2e51"
+},
+{
+"Nom": "La Turlutte",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Lège-Cap-Ferret",
+"Code postal": "33950",
+"url": "https://app.notion.com/p/42ab1ed9333b81b9b2f6d7d73ca85705"
+},
+{
+"Nom": "Impressions",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b81bdac02cbe3fdf31a00"
+},
+{
+"Nom": "Le Tertre",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b81c1b6a4c82e5d6cc006"
+},
+{
+"Nom": "Annette",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b81c39bdddfebb24f0951"
+},
+{
+"Nom": "Le Chai",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Sainte-Marie-de-Ré",
+"Code postal": "17740",
+"url": "https://app.notion.com/p/42ab1ed9333b81c783e1f58d76e8263a"
+},
+{
+"Nom": "L'Envers du Décor",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b81c7a7acc8582da8f69b"
+},
+{
+"Nom": "Le Jour du Poisson",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Denis-d'Oléron",
+"Code postal": "17650",
+"url": "https://app.notion.com/p/42ab1ed9333b81ca8748c89d4f56761d"
+},
+{
+"Nom": "Host",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b81cab9f2c3bef51f4a5f"
+},
+{
+"Nom": "Le Serghi",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Martin-de-Ré",
+"Code postal": "17410",
+"url": "https://app.notion.com/p/42ab1ed9333b81cca188d92a30f3f3b4"
+},
+{
+"Nom": "Naissain",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Le Teich",
+"Code postal": "33470",
+"url": "https://app.notion.com/p/42ab1ed9333b81cd9d5ffad8972975d5"
+},
+{
+"Nom": "Arco",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b81dc91efdefb4685cb40"
+},
+{
+"Nom": "Rafales",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Royan",
+"Code postal": "17200",
+"url": "https://app.notion.com/p/42ab1ed9333b81dc9bb5e336ad72abec"
+},
+{
+"Nom": "L'Hysope",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Jarrie",
+"Code postal": "17220",
+"url": "https://app.notion.com/p/42ab1ed9333b81dd8673fe35b7731199"
+},
+{
+"Nom": "La Table de Catusseau",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pomerol",
+"Code postal": "33500",
+"url": "https://app.notion.com/p/42ab1ed9333b81ea9196db4b489fc47d"
+},
+{
+"Nom": "La Table de la Maison",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Langon",
+"Code postal": "33210",
+"url": "https://app.notion.com/p/42ab1ed9333b81f3b3aafb7fa74a1928"
+},
+{
+"Nom": "Ro'cha",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Le Bouscat",
+"Code postal": "33110",
+"url": "https://app.notion.com/p/42ab1ed9333b81f6a13ce356de997257"
+},
+{
+"Nom": "L'Astrolabe",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b81f7ba2cd92da936504f"
+},
+{
+"Nom": "Briemm",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "L'Houmeau",
+"Code postal": "17137",
+"url": "https://app.notion.com/p/42ab1ed9333b81ff8687ec739eec5cc9"
+},
+{
+"Nom": "Bo-tannique",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8102856ed35cd86057a2"
+},
+{
+"Nom": "Epicentre",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8104bfcfcfcb5e8e345e"
+},
+{
+"Nom": "Madame B",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81068c22cb11f815cc7a"
+},
+{
+"Nom": "Les Allées",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Justin",
+"Code postal": "40240",
+"url": "https://app.notion.com/p/42ab1ed9333b810a8fe1f863bda12596"
+},
+{
+"Nom": "Passage Secret",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b810b8e28f4874f1acb60"
+},
+{
+"Nom": "L'Atelier Flavien Valère",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Langon",
+"Code postal": "33210",
+"url": "https://app.notion.com/p/42ab1ed9333b8112a784f14e96fa345f"
+},
+{
+"Nom": "Au Comptoir d'Augusta",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8116be78e2868a2084a5"
+},
+{
+"Nom": "Quanjude",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b811c8e6ce65ffe08635e"
+},
+{
+"Nom": "OST",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8129976fd2fe83d1aa17"
+},
+{
+"Nom": "Panaille",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81328efadcb0d1cec3a4"
+},
+{
+"Nom": "La Tupina",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8139b9b7f29657e6ed22"
+},
+{
+"Nom": "Kedem",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81458936dc4418a1c165"
+},
+{
+"Nom": "Arcada",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81488525f3b88e955138"
+},
+{
+"Nom": "Luna",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8150a0add03dd4474dfd"
+},
+{
+"Nom": "Le Moulin de Poustagnacq",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Paul-lès-Dax",
+"Code postal": "40990",
+"url": "https://app.notion.com/p/42ab1ed9333b81588cbbc3753c14a5ff"
+},
+{
+"Nom": "Le Classique",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b815cbb2dc413c4b01876"
+},
+{
+"Nom": "Bistrot Cul Sec",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8166a8d0cab08c4cfb0a"
+},
+{
+"Nom": "Chez GN",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Cestas",
+"Code postal": "33610",
+"url": "https://app.notion.com/p/42ab1ed9333b816c8fd3ed46058d0da1"
+},
+{
+"Nom": "Mets Mots",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b816ca455e01ebfe7952d"
+},
+{
+"Nom": "La Fine Bouche",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b817ea618fc15489b09b0"
+},
+{
+"Nom": "Ishikawa",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8181a68ddcacd9621c43"
+},
+{
+"Nom": "Point Rouge",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81859331e18b0ea24bba"
+},
+{
+"Nom": "Racines by Daniel Gallacher",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8188af44f3cef399b5de"
+},
+{
+"Nom": "C'Yusha",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b818f8fa2cbe7fd28304d"
+},
+{
+"Nom": "Les Têtes d'Ail",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Vieux-Boucau-les-Bains",
+"Code postal": "40480",
+"url": "https://app.notion.com/p/42ab1ed9333b8190be48f550659626f1"
+},
+{
+"Nom": "La Table d'Inomoto",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-André-de-Cubzac",
+"Code postal": "33240",
+"url": "https://app.notion.com/p/42ab1ed9333b81919b31fc0e54a99db4"
+},
+{
+"Nom": "Acacia",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Arcachon",
+"Code postal": "33120",
+"url": "https://app.notion.com/p/42ab1ed9333b8195a078f23814c1b6b4"
+},
+{
+"Nom": "Vivants",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81989533c0ee357041dd"
+},
+{
+"Nom": "Il Vicolo Rosso",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81a89f39f819cc58f63d"
+},
+{
+"Nom": "Zéphirine",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81b89209c7699cd3b0d5"
+},
+{
+"Nom": "Influences",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81ba81dfe72e1af92b8d"
+},
+{
+"Nom": "Le Cercle de Montaigne",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81baa634d94fef423a4b"
+},
+{
+"Nom": "Lume",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81baad68de3a2a4246c7"
+},
+{
+"Nom": "Bistro' 50",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Gujan-Mestras",
+"Code postal": "33470",
+"url": "https://app.notion.com/p/42ab1ed9333b81c2b3a6e83fb4571ab4"
+},
+{
+"Nom": "Fleur des Pins",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Arcachon",
+"Code postal": "33120",
+"url": "https://app.notion.com/p/42ab1ed9333b81c587edf5e224a2f177"
+},
+{
+"Nom": "Joki",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81c5aecdf5ed28f0892d"
+},
+{
+"Nom": "Ko-sometsuke 2K",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Arcachon",
+"Code postal": "33120",
+"url": "https://app.notion.com/p/42ab1ed9333b81ccb297e9926528abbc"
+},
+{
+"Nom": "Le Chapon Fin",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81d09d0dd7edc98408e0"
+},
+{
+"Nom": "La Chapelle de Guiraud",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Sauternes",
+"Code postal": "33210",
+"url": "https://app.notion.com/p/42ab1ed9333b81d197cef7f13228c6f7"
+},
+{
+"Nom": "Le 7 Restaurant Panoramique",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81d29365dcc8ea2ae4a8"
+},
+{
+"Nom": "Au Bistrot",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81d4b3cac69e5b1a15b5"
+},
+{
+"Nom": "Haliotis",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Teste-de-Buch",
+"Code postal": "33115",
+"url": "https://app.notion.com/p/42ab1ed9333b81d5b904f7ebfe6d4bbd"
+},
+{
+"Nom": "Symbiose",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81d8a172fc80be214b31"
+},
+{
+"Nom": "Sens",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81dea0b3ea743e290575"
+},
+{
+"Nom": "Loco by Jem's",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81e1bd93c5310fdeb43e"
+},
+{
+"Nom": "L'Aillet",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Teste-de-Buch",
+"Code postal": "33115",
+"url": "https://app.notion.com/p/42ab1ed9333b81e1beb1e29b911244ac"
+},
+{
+"Nom": "La Table du Marensin",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Uza",
+"Code postal": "40170",
+"url": "https://app.notion.com/p/42ab1ed9333b81e3b390dfc0132e0f21"
+},
+{
+"Nom": "Inima",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81e788e8d023d6c07b20"
+},
+{
+"Nom": "Le Quatrième Mur",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81eca4cbfb340305de9c"
+},
+{
+"Nom": "Côté Bastide",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Sainte-Foy-la-Grande",
+"Code postal": "33220",
+"url": "https://app.notion.com/p/42ab1ed9333b81eea606df74b1c6e6d8"
+},
+{
+"Nom": "Ilura",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Jean-de-Luz",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b810082c4ea8655cdbf44"
+},
+{
+"Nom": "La Ferme Ilharregui Baita",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Urrugne",
+"Code postal": "64122",
+"url": "https://app.notion.com/p/42ab1ed9333b81029928d22b47a01b8d"
+},
+{
+"Nom": "Maison Joanto",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Briscous",
+"Code postal": "64240",
+"url": "https://app.notion.com/p/42ab1ed9333b81078b38df035898d02c"
+},
+{
+"Nom": "Chez Mattin",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Ciboure",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b81089e56e51f98cddb3f"
+},
+{
+"Nom": "La Ferme aux Grives",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Eugénie-les-Bains",
+"Code postal": "40320",
+"url": "https://app.notion.com/p/42ab1ed9333b81098eccf918188ce3d6"
+},
+{
+"Nom": "La Palantxa",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Mouguerre",
+"Code postal": "64990",
+"url": "https://app.notion.com/p/42ab1ed9333b810fbb93f4d228cddc6d"
+},
+{
+"Nom": "Terrae",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Cambo-les-Bains",
+"Code postal": "64250",
+"url": "https://app.notion.com/p/42ab1ed9333b811b99e5f57b3992c0c0"
+},
+{
+"Nom": "Les Hortensias du Lac",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Soorts-Hossegor",
+"Code postal": "40150",
+"url": "https://app.notion.com/p/42ab1ed9333b8127af7ecad6f96e3f96"
+},
+{
+"Nom": "Restaurant Bonnet",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Itxassou",
+"Code postal": "64250",
+"url": "https://app.notion.com/p/42ab1ed9333b813290bee237317079e4"
+},
+{
+"Nom": "Brut, Table de saison",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Jean-de-Luz",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b81348bf0d2eb17dfa5cc"
+},
+{
+"Nom": "Pluviôse",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Jean-de-Luz",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b8134a016ea135177561f"
+},
+{
+"Nom": "La Table des Pins",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Mézos",
+"Code postal": "40170",
+"url": "https://app.notion.com/p/42ab1ed9333b8136848bdcce77b61af2"
+},
+{
+"Nom": "Getaria",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Guéthary",
+"Code postal": "64210",
+"url": "https://app.notion.com/p/42ab1ed9333b8142ba75f42bb7e2b9c1"
+},
+{
+"Nom": "L'Esberit",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bizanos",
+"Code postal": "64320",
+"url": "https://app.notion.com/p/42ab1ed9333b8146a99ed355057da912"
+},
+{
+"Nom": "L'Ossau",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b8149a6c0e97b10c06a5a"
+},
+{
+"Nom": "Les Pipelettes",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b814e9086e5afda986d6e"
+},
+{
+"Nom": "La Galupe",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Urt",
+"Code postal": "64240",
+"url": "https://app.notion.com/p/42ab1ed9333b814fb37af978fcce903d"
+},
+{
+"Nom": "Òste",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Dax",
+"Code postal": "40100",
+"url": "https://app.notion.com/p/42ab1ed9333b815c9d8ecc3dfbad7b01"
+},
+{
+"Nom": "Alcalde",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Jean-de-Luz",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b81619ff4f9e63d8504e2"
+},
+{
+"Nom": "Villa Mirasol - Bistrot 1912",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Mont-de-Marsan",
+"Code postal": "40000",
+"url": "https://app.notion.com/p/42ab1ed9333b8166a4bff2214aab160d"
+},
+{
+"Nom": "Ferme Lizarraga",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Urrugne",
+"Code postal": "64122",
+"url": "https://app.notion.com/p/42ab1ed9333b816eb565d92de2a796ea"
+},
+{
+"Nom": "Maison Amaé",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Jean-de-Luz",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b817d8d0fc1ae13f859bc"
+},
+{
+"Nom": "Arraditz",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Lescar",
+"Code postal": "64230",
+"url": "https://app.notion.com/p/42ab1ed9333b817e9dcfc3cbf7f60ea8"
+},
+{
+"Nom": "La Petite Table",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Capbreton",
+"Code postal": "40130",
+"url": "https://app.notion.com/p/42ab1ed9333b81869a99f5ae0357cc4a"
+},
+{
+"Nom": "Complices",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Dax",
+"Code postal": "40100",
+"url": "https://app.notion.com/p/42ab1ed9333b818fa8efe2418846c0ef"
+},
+{
+"Nom": "L'Interprète",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b8191a33edcd6ad7ef79e"
+},
+{
+"Nom": "La Cuisine",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Capbreton",
+"Code postal": "40130",
+"url": "https://app.notion.com/p/42ab1ed9333b8194977be9f727fdd30d"
+},
+{
+"Nom": "Jean des Sables",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Soorts-Hossegor",
+"Code postal": "40150",
+"url": "https://app.notion.com/p/42ab1ed9333b819da4b1fbb1b0d34bf8"
+},
+{
+"Nom": "L'Esquirou",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Capbreton",
+"Code postal": "40130",
+"url": "https://app.notion.com/p/42ab1ed9333b81a5b293f35fdea5e730"
+},
+{
+"Nom": "Chez Flo",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Parentis-en-Born",
+"Code postal": "40160",
+"url": "https://app.notion.com/p/42ab1ed9333b81a6b603da73dc29d32b"
+},
+{
+"Nom": "Les Clefs d'Argent",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Mont-de-Marsan",
+"Code postal": "40000",
+"url": "https://app.notion.com/p/42ab1ed9333b81ababe3e9cc444e64db"
+},
+{
+"Nom": "La Maison",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Orthez",
+"Code postal": "64300",
+"url": "https://app.notion.com/p/42ab1ed9333b81b1b886dd7ab3d9ee97"
+},
+{
+"Nom": "Hordago",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Sare",
+"Code postal": "64310",
+"url": "https://app.notion.com/p/42ab1ed9333b81b2b526fd1152692104"
+},
+{
+"Nom": "Instincts",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Jean-de-Luz",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b81b9af38f0d80b08faa9"
+},
+{
+"Nom": "Goustut",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Capbreton",
+"Code postal": "40130",
+"url": "https://app.notion.com/p/42ab1ed9333b81c093a3eac3df7b5e7e"
+},
+{
+"Nom": "Gaua",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Urrugne",
+"Code postal": "64122",
+"url": "https://app.notion.com/p/42ab1ed9333b81c69a6cfe50a83dd901"
+},
+{
+"Nom": "Petit Grill Basque",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Jean-de-Luz",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b81ccbcd8d177c2c9ad2f"
+},
+{
+"Nom": "Maison Devaux",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Rion-des-Landes",
+"Code postal": "40370",
+"url": "https://app.notion.com/p/42ab1ed9333b81cd9169c93803976829"
+},
+{
+"Nom": "Elizaberriko Etxeberria",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Hasparren",
+"Code postal": "64240",
+"url": "https://app.notion.com/p/42ab1ed9333b81d29cd7ef3896c1146a"
+},
+{
+"Nom": "Bizi Ona",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Sare",
+"Code postal": "64310",
+"url": "https://app.notion.com/p/42ab1ed9333b81d4a9c5db42ff08ad0c"
+},
+{
+"Nom": "Olhabidea",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Sare",
+"Code postal": "64310",
+"url": "https://app.notion.com/p/42ab1ed9333b81d78ed2f4092c4c416c"
+},
+{
+"Nom": "Flaveurs - Domaine Mont-Riant",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Jurançon",
+"Code postal": "64110",
+"url": "https://app.notion.com/p/42ab1ed9333b81d99883dc044c4b5e21"
+},
+{
+"Nom": "Paute",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b81dab771cbfa186ee93c"
+},
+{
+"Nom": "Maynats",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b81e08a32ddfa1fa83166"
+},
+{
+"Nom": "Resto Dit Vin",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b81e68600dde3272e842c"
+},
+{
+"Nom": "Le Bellevue",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Cambo-les-Bains",
+"Code postal": "64250",
+"url": "https://app.notion.com/p/42ab1ed9333b81e988d3fd9a7c783691"
+},
+{
+"Nom": "Restaurant Arcé",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Étienne-de-Baïgorry",
+"Code postal": "64430",
+"url": "https://app.notion.com/p/42ab1ed9333b81e9b353c0bc93c29472"
+},
+{
+"Nom": "L'Auberge du Pas de Vent",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pouillon",
+"Code postal": "40350",
+"url": "https://app.notion.com/p/42ab1ed9333b81ec9d35ea67a6bcec13"
+},
+{
+"Nom": "L'Essentiel",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Jean-de-Luz",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b81f283f4f80d58432890"
+},
+{
+"Nom": "Ama",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Cambo-les-Bains",
+"Code postal": "64250",
+"url": "https://app.notion.com/p/42ab1ed9333b81f9a0abfe2916164f01"
+},
+{
+"Nom": "Léonie",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b81009398d5b75740ea8d"
+},
+{
+"Nom": "Agapes",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b8107bf4dce7bd3fa6f56"
+},
+{
+"Nom": "Basa",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b8111aac3ca698728ebb5"
+},
+{
+"Nom": "Lurrak",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Arbonne",
+"Code postal": "64210",
+"url": "https://app.notion.com/p/42ab1ed9333b81129f3fcb647a0825da"
+},
+{
+"Nom": "La Table - Sébastien Gravé",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b811a9c71c7b05125a690"
+},
+{
+"Nom": "Jumo & Co",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b81229d44d05087badf1c"
+},
+{
+"Nom": "Marius",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b8125b7ffc707c4076bac"
+},
+{
+"Nom": "Ahizpak",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bidart",
+"Code postal": "64210",
+"url": "https://app.notion.com/p/42ab1ed9333b812a8226c7b7b609e260"
+},
+{
+"Nom": "Stéphane Tournié - Les Jardins de l'Opéra",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b812ab763d0ecc8819230"
+},
+{
+"Nom": "Freya",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b812ca9c5cef49f286d5a"
+},
+{
+"Nom": "Art'zain",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Irissarry",
+"Code postal": "64780",
+"url": "https://app.notion.com/p/42ab1ed9333b812fb4f2fbf8458d3cf9"
+},
+{
+"Nom": "La Grange",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b813a9e36c813a053a772"
+},
+{
+"Nom": "L'Entre Deux",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b8143aa2ae417e8bd6ad9"
+},
+{
+"Nom": "Germaine",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b81449790d11c6bf4ff28"
+},
+{
+"Nom": "Briket' Bistrot",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Guéthary",
+"Code postal": "64210",
+"url": "https://app.notion.com/p/42ab1ed9333b8148b0b1e0ee266cd379"
+},
+{
+"Nom": "Maison Chilo",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Barcus",
+"Code postal": "64130",
+"url": "https://app.notion.com/p/42ab1ed9333b8148bac5d348367d87bc"
+},
+{
+"Nom": "En Pleine Nature",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Quint-Fonsegrives",
+"Code postal": "31130",
+"url": "https://app.notion.com/p/42ab1ed9333b814c90e3ec2869a38612"
+},
+{
+"Nom": "Jarapea",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Irouléguy",
+"Code postal": "64220",
+"url": "https://app.notion.com/p/42ab1ed9333b814ebf2ce1bcbfe4b1d2"
+},
+{
+"Nom": "Argi Eder",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Ainhoa",
+"Code postal": "64250",
+"url": "https://app.notion.com/p/42ab1ed9333b815aacc0c7774ec00a5b"
+},
+{
+"Nom": "Gaztelur",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Arcangues",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b8162862ff2d6e01208e5"
+},
+{
+"Nom": "Bar mada",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b816bb6d7d264f7c4d6ce"
+},
+{
+"Nom": "Goxoki",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b816e8db5dd67701bf044"
+},
+{
+"Nom": "L'Alchimie",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b816ebf23c5047d14d03c"
+},
+{
+"Nom": "Kaldera",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b816f8410d00b44f616f2"
+},
+{
+"Nom": "L'Écorce",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81798bd6c51db97d5170"
+},
+{
+"Nom": "Etchemaite",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Larrau",
+"Code postal": "64560",
+"url": "https://app.notion.com/p/42ab1ed9333b8179a0b3cc887213f9c2"
+},
+{
+"Nom": "Relief",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b8179a6f1f77ed5375fda"
+},
+{
+"Nom": "Le Saleya",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b817bb98ef5a98e8abe85"
+},
+{
+"Nom": "Pluma",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b817ebaefc0875db14084"
+},
+{
+"Nom": "Omnivore",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pau",
+"Code postal": "64000",
+"url": "https://app.notion.com/p/42ab1ed9333b818a9365e264b1bed4c0"
+},
+{
+"Nom": "La Maison Despouès",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Puylausic",
+"Code postal": "32220",
+"url": "https://app.notion.com/p/42ab1ed9333b8194938ad8397443c477"
+},
+{
+"Nom": "Le Gantxo",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Guiche",
+"Code postal": "64520",
+"url": "https://app.notion.com/p/42ab1ed9333b8195aa28c0ebfcc5f265"
+},
+{
+"Nom": "Maison Pellestor Veyrier",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Colomiers",
+"Code postal": "31770",
+"url": "https://app.notion.com/p/42ab1ed9333b8196a6b4f1dfbb326080"
+},
+{
+"Nom": "Ezkia",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bidart",
+"Code postal": "64210",
+"url": "https://app.notion.com/p/42ab1ed9333b81999e29e234fb19cc55"
+},
+{
+"Nom": "Ithurria Côté Bistrot",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Ainhoa",
+"Code postal": "64250",
+"url": "https://app.notion.com/p/42ab1ed9333b819fbdd4cdcf0e63eeab"
+},
+{
+"Nom": "Dialogues",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b81a5896ac1a0e0bba31a"
+},
+{
+"Nom": "Michel Sarran",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81b39737ea9cb40fa18b"
+},
+{
+"Nom": "Frenchie Biarritz",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b81beadbec78738f95175"
+},
+{
+"Nom": "Py-r",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81c6a18fd67807d86168"
+},
+{
+"Nom": "SEPT",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81cd9c40ffe7606f3a3a"
+},
+{
+"Nom": "Acte 2 Yannick Delpech",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Toulouse",
+"Code postal": "31000",
+"url": "https://app.notion.com/p/42ab1ed9333b81d3bd4deb7c70b6ca58"
+},
+{
+"Nom": "AHPĒ",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b81d7b52bd1170b219d93"
+},
+{
+"Nom": "L'Aparté",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Montrabé",
+"Code postal": "31850",
+"url": "https://app.notion.com/p/42ab1ed9333b81dc8bd9e854edf6c604"
+},
+{
+"Nom": "Auberge de la Forge",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Lavalette",
+"Code postal": "31590",
+"url": "https://app.notion.com/p/42ab1ed9333b81dc96aae9af22650077"
+},
+{
+"Nom": "Nuance",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b81f089b9e340dfa5f4e3"
+},
+{
+"Nom": "Osméra",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bayonne",
+"Code postal": "64100",
+"url": "https://app.notion.com/p/42ab1ed9333b81f2afe8df28bd913332"
+},
+{
+"Nom": "Maison Oppoca",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Ainhoa",
+"Code postal": "64250",
+"url": "https://app.notion.com/p/42ab1ed9333b81f688ebedbdb0105ace"
+},
+{
+"Nom": "Le Puits Saint Jacques",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Pujaudran",
+"Code postal": "32600",
+"url": "https://app.notion.com/p/42ab1ed9333b81f6a85cfb00ae22a009"
+},
+{
+"Nom": "En Marge",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Aureville",
+"Code postal": "31320",
+"url": "https://app.notion.com/p/42ab1ed9333b81f6bd68dee4fb860dd0"
+},
+{
+"Nom": "Le Sin",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b81f78bb8f496983712f3"
+},
+{
+"Nom": "Le Cercle Guiraud",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Sauternes",
+"Code postal": "33210",
+"url": "https://app.notion.com/p/42ab1ed9333b8110b7e9fd5c03cdd585"
+},
+{
+"Nom": "Nacre",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Arès",
+"Code postal": "33740",
+"url": "https://app.notion.com/p/42ab1ed9333b81119fe2e4030ff85994"
+},
+{
+"Nom": "Choko Ona",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Espelette",
+"Code postal": "64250",
+"url": "https://app.notion.com/p/42ab1ed9333b81128c27fe35a4a47dc5"
+},
+{
+"Nom": "Ressources",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81138180f873606dcaaf"
+},
+{
+"Nom": "Les Belles Perdrix de Troplong Mondot",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b8127b543d029f0ee9630"
+},
+{
+"Nom": "La Table Mirasol",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Mont-de-Marsan",
+"Code postal": "40000",
+"url": "https://app.notion.com/p/42ab1ed9333b8129a850f4ce690fcb2e"
+},
+{
+"Nom": "Le Petit Léon",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Léon-sur-Vézère",
+"Code postal": "24290",
+"url": "https://app.notion.com/p/42ab1ed9333b812a9500e747b6daa3ee"
+},
+{
+"Nom": "Tentazioni",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8132a8dadfcfc65e41a1"
+},
+{
+"Nom": "L'Auberge Saint Jean",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Jean-de-Blaignac",
+"Code postal": "33420",
+"url": "https://app.notion.com/p/42ab1ed9333b814099b2c17553e0897c"
+},
+{
+"Nom": "La Table de Cédric Béchade - L'Auberge Basque",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Pée-sur-Nivelle",
+"Code postal": "64310",
+"url": "https://app.notion.com/p/42ab1ed9333b81418ed0f20680858ee0"
+},
+{
+"Nom": "Ithurria",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Ainhoa",
+"Code postal": "64250",
+"url": "https://app.notion.com/p/42ab1ed9333b81449431c73d23fa4c70"
+},
+{
+"Nom": "Le Patio",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Arcachon",
+"Code postal": "33120",
+"url": "https://app.notion.com/p/42ab1ed9333b814e8d01f9762f9dd772"
+},
+{
+"Nom": "Lore Ttipia - Auberge Ostape",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bidarray",
+"Code postal": "64780",
+"url": "https://app.notion.com/p/42ab1ed9333b814e9554db605e458206"
+},
+{
+"Nom": "Lalique",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bommes",
+"Code postal": "33210",
+"url": "https://app.notion.com/p/42ab1ed9333b81558184daa0d27338a2"
+},
+{
+"Nom": "Les Prés d'Eugénie - Michel Guérard",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Eugénie-les-Bains",
+"Code postal": "40320",
+"url": "https://app.notion.com/p/42ab1ed9333b8156b672f700ec43cd75"
+},
+{
+"Nom": "Le Prince Noir - Vivien Durand",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Lormont",
+"Code postal": "33310",
+"url": "https://app.notion.com/p/42ab1ed9333b8156b988e9a300c8c0d0"
+},
+{
+"Nom": "L'Écailler",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Flotte",
+"Code postal": "17630",
+"url": "https://app.notion.com/p/42ab1ed9333b81578caee27dbfed025a"
+},
+{
+"Nom": "Le Pavillon des Boulevards",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8158a949d95b8c504ba4"
+},
+{
+"Nom": "Le Moulin de l'Abbaye",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Brantôme en Périgord",
+"Code postal": "24310",
+"url": "https://app.notion.com/p/42ab1ed9333b815a8ea3c07c1f03b36d"
+},
+{
+"Nom": "Briketenia",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Guéthary",
+"Code postal": "64210",
+"url": "https://app.notion.com/p/42ab1ed9333b81679081ef23c274643e"
+},
+{
+"Nom": "La Table d'Aurélien Largeau",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b816ca3c0f862141e272e"
+},
+{
+"Nom": "Amicis",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b816caf5fe2c24a6b4cb2"
+},
+{
+"Nom": "Le 1862 - Les Glycines",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Les Eyzies",
+"Code postal": "24260",
+"url": "https://app.notion.com/p/42ab1ed9333b816f8e26d19e1581e2f5"
+},
+{
+"Nom": "La Table de Pavie",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b8170abdfe825a59a3a2b"
+},
+{
+"Nom": "Relais de la Poste",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Magescq",
+"Code postal": "40140",
+"url": "https://app.notion.com/p/42ab1ed9333b817284cfd05cc93b238b"
+},
+{
+"Nom": "Les Frères Ibarboure",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bidart",
+"Code postal": "64210",
+"url": "https://app.notion.com/p/42ab1ed9333b81759681eb73127025c9"
+},
+{
+"Nom": "La Tour des Vents",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Monbazillac",
+"Code postal": "24240",
+"url": "https://app.notion.com/p/42ab1ed9333b8175b060f79c3c4e391b"
+},
+{
+"Nom": "La Table d'Hôtes - Le Quatrième Mur",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81859cf1cf3082613e81"
+},
+{
+"Nom": "Le Pressoir d'Argent - Gordon Ramsay",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b8187b9bbc8bd78051890"
+},
+{
+"Nom": "La Grand'Vigne - Les Sources de Caudalie",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Martillac",
+"Code postal": "33650",
+"url": "https://app.notion.com/p/42ab1ed9333b81889743c9adeda2daac"
+},
+{
+"Nom": "Moulin d'Alotz",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Arcangues",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b818b8acddbcbe74cc089"
+},
+{
+"Nom": "L'Impertinent",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Biarritz",
+"Code postal": "64200",
+"url": "https://app.notion.com/p/42ab1ed9333b819c8de5dde92af34658"
+},
+{
+"Nom": "Ekaitza",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Ciboure",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b81a2bd2ae6b27adce661"
+},
+{
+"Nom": "Villa de l'Étang Blanc",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Seignosse",
+"Code postal": "40510",
+"url": "https://app.notion.com/p/42ab1ed9333b81a99b87d9a2ca47da4b"
+},
+{
+"Nom": "Le Saint-James",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bouliac",
+"Code postal": "33270",
+"url": "https://app.notion.com/p/42ab1ed9333b81aa880cc2901119f43d"
+},
+{
+"Nom": "Le Vieux Logis",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Trémolat",
+"Code postal": "24510",
+"url": "https://app.notion.com/p/42ab1ed9333b81ab9a7fe9e804aa2b03"
+},
+{
+"Nom": "Christopher Coutanceau",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Rochelle",
+"Code postal": "17000",
+"url": "https://app.notion.com/p/42ab1ed9333b81b8b122e5b306913532"
+},
+{
+"Nom": "Cent33",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81c1b2dcd1a360faebcc"
+},
+{
+"Nom": "Auberge Le Prieuré",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Moirax",
+"Code postal": "47310",
+"url": "https://app.notion.com/p/42ab1ed9333b81c382d6f6732c982017"
+},
+{
+"Nom": "Le Skiff Club",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "La Teste-de-Buch",
+"Code postal": "33115",
+"url": "https://app.notion.com/p/42ab1ed9333b81c4b582c7f1505b7a93"
+},
+{
+"Nom": "La Maison de Pierre",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Hasparren",
+"Code postal": "64240",
+"url": "https://app.notion.com/p/42ab1ed9333b81cab7ecf51eb3193e53"
+},
+{
+"Nom": "L'Orangerie",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Eugénie-les-Bains",
+"Code postal": "40320",
+"url": "https://app.notion.com/p/42ab1ed9333b81d69d32e25c2093bcb8"
+},
+{
+"Nom": "Soléna",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81da9d12f7c21da011bf"
+},
+{
+"Nom": "L'Essentiel",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Périgueux",
+"Code postal": "24000",
+"url": "https://app.notion.com/p/42ab1ed9333b81e3b7b5f2703a0a843d"
+},
+{
+"Nom": "Le Kaïku",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Jean-de-Luz",
+"Code postal": "64500",
+"url": "https://app.notion.com/p/42ab1ed9333b81e4b7f1dbb4570d5c32"
+},
+{
+"Nom": "Maison Nouvelle",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81e8be8cf2f21a841cc8"
+},
+{
+"Nom": "Le Hittau",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Vincent-de-Tyrosse",
+"Code postal": "40230",
+"url": "https://app.notion.com/p/42ab1ed9333b81ef9ee4dabec7e14db9"
+},
+{
+"Nom": "Logis de la Cadène",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Saint-Émilion",
+"Code postal": "33330",
+"url": "https://app.notion.com/p/42ab1ed9333b81f7995af40e5e1385ca"
+},
+{
+"Nom": "Les Fresques - Château des Vigiers",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Monestier",
+"Code postal": "24240",
+"url": "https://app.notion.com/p/42ab1ed9333b81fd88e2e6ecf1092973"
+},
+{
+"Nom": "L'Oiseau Bleu",
+"Statut": "À contacter",
+"Type": "Restaurant",
+"Ville": "Bordeaux",
+"Code postal": "33000",
+"url": "https://app.notion.com/p/42ab1ed9333b81fda4a1dc65d2380f97"
+}
+],
 "zones": [
 {
 "Zone": "Dordogne",
@@ -26,7 +5371,7 @@
 "Code": "65",
 "Ville": "",
 "Enjeu": "À explorer",
-"Notes": "Ajouté par Calliste le 01/12/2026. Niveau d'enjeu à fixer.",
+"Notes": "Gardé mais pas prioritaire (validé à trois le 02/12/2026).",
 "url": "https://app.notion.com/p/429b1ed9333b81598618e26e8bd7c575"
 },
 {
